@@ -1,15 +1,14 @@
 *.iml
+.idea/
 .gradle
 /local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
 .DS_Store
-/build
+build
 /captures
 .externalNativeBuild
 .cxx
 local.properties
+
+# 允许跟踪 app 模块的构建产物
+!app/build/
+!app/build/**
