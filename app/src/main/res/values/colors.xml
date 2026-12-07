@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- 事件操作按钮颜色 -->
+    <color name="event_action_add">#4CAF50</color>
+    <color name="event_action_highlight">#1E88E5</color>
+    <color name="event_action_rename">#FFC107</color>
+    <color name="event_action_delete">#F44336</color>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 桌面组件（浅色） -->
+    <color name="widget_background">#FFFFFFFF</color>
+    <color name="widget_text">#FF1C1B1F</color>
+    <color name="widget_text_secondary">#FF6B6B6B</color>
+    <color name="widget_add_background">#FFF0F0F0</color>
+    <color name="widget_divider">#FFE8E8E8</color>
+    <color name="widget_done_bg">#FFE6E6E6</color>
+    <color name="widget_done_text">#FF757575</color>
+</resources>

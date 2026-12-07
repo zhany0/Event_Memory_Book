@@ -1,0 +1,51 @@
+<resources>
+    <string name="app_name">事件记忆簿</string>
+
+    <!-- 日历界面 -->
+    <string name="calendar_month_title">%1$d年%2$d月</string>
+    <string name="calendar_today">今天</string>
+    <string name="calendar_pick_month_year">选择年月</string>
+    <string name="calendar_month_label">%1$d月</string>
+    <string name="calendar_year_label">%1$d年</string>
+    <string name="calendar_events_title">%1$d月%2$d日 事件记录</string>
+    <string name="calendar_no_events">当天暂无事件记录</string>
+    <string name="calendar_add_event_desc">添加事件</string>
+    <string name="calendar_add_event_title">添加事件</string>
+    <string name="calendar_rename_event_title">重命名事件</string>
+    <string name="calendar_save">保存</string>
+    <string name="event_action_add">+1</string>
+    <string name="event_action_highlight">高亮</string>
+    <string name="event_action_add_desc">添加到当日</string>
+    <string name="event_action_rename">重命名</string>
+    <string name="event_action_delete">删除</string>
+    <string name="calendar_event_hint">想要记录什么事呢</string>
+    <string name="calendar_event_name_empty">请输入事件名称</string>
+    <string name="calendar_event_name_duplicate">事件名称已存在</string>
+    <string name="calendar_event_already_added">今天已经做过这件事了</string>
+    <string name="calendar_add">添加</string>
+    <string name="calendar_cancel">取消</string>
+    <string name="calendar_delete">删除</string>
+    <string name="calendar_delete_event_message">确认删除“%1$s”吗？</string>
+    <string name="event_confirm_delete">确认删除</string>
+    <string name="event_swipe_remark">备注</string>
+    <string name="calendar_remark_title">备注</string>
+    <string name="calendar_remark_hint">记录备注内容</string>
+    <string name="calendar_prev_month">上个月</string>
+    <string name="calendar_next_month">下个月</string>
+
+    <!-- 桌面组件 -->
+    <string name="widget_name">事件记忆簿</string>
+    <string name="widget_description">显示所有已创建的事件，可快速 +1</string>
+    <string name="widget_empty">暂无事件，点击下方添加</string>
+    <string name="widget_add_event">＋ 添加事件</string>
+    <string name="widget_added_today">已记录</string>
+    <string-array name="calendar_weekdays">
+        <item>日</item>
+        <item>一</item>
+        <item>二</item>
+        <item>三</item>
+        <item>四</item>
+        <item>五</item>
+        <item>六</item>
+    </string-array>
+</resources>
