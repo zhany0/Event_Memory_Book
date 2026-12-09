@@ -3,9 +3,11 @@
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
 
-    <!-- 事件操作按钮颜色 -->
-    <color name="event_action_add">#4CAF50</color>
-    <color name="event_action_highlight">#1E88E5</color>
-    <color name="event_action_rename">#FFC107</color>
-    <color name="event_action_delete">#F44336</color>
+    <!-- 事件操作按钮颜色（整体加深，避免过亮显色导致视觉重心不齐） -->
+    <color name="event_action_add">#2E7D32</color>
+    <color name="event_action_highlight">#1565C0</color>
+    <color name="event_action_rename">#F9A825</color>
+    <color name="event_action_delete">#C62828</color>
+    <!-- 记录项左滑菜单「备注」：中性蓝灰，与蓝/红按钮统一为实色按钮 -->
+    <color name="event_action_remark">#546E7A</color>
 </resources>

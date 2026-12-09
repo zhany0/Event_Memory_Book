@@ -8,7 +8,7 @@
     <!-- 背后菜单：内容层左滑后露出 -->
     <LinearLayout
         android:id="@+id/swipeMenu"
-        android:layout_width="144dp"
+        android:layout_width="216dp"
         android:layout_height="match_parent"
         android:layout_gravity="end"
         android:orientation="horizontal">
@@ -18,11 +18,22 @@
             android:layout_width="0dp"
             android:layout_height="match_parent"
             android:layout_weight="1"
-            android:background="?attr/colorSurfaceVariant"
+            android:background="@color/event_action_remark"
             android:gravity="center"
             android:text="@string/event_swipe_remark"
-            android:textColor="?attr/colorOnSurfaceVariant"
-            android:textSize="14sp" />
+            android:textColor="@color/white"
+            android:textSize="13sp" />
+
+        <TextView
+            android:id="@+id/btnAddPhoto"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@color/event_action_highlight"
+            android:gravity="center"
+            android:text="@string/event_swipe_add_photo"
+            android:textColor="@color/white"
+            android:textSize="13sp" />
 
         <TextView
             android:id="@+id/btnDeleteRecord"
@@ -33,7 +44,7 @@
             android:gravity="center"
             android:text="@string/calendar_delete"
             android:textColor="@color/white"
-            android:textSize="14sp" />
+            android:textSize="13sp" />
     </LinearLayout>
 
     <!-- 内容层：可左滑，背景需不透明以遮住背后菜单 -->
@@ -47,6 +58,8 @@
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
+            android:clipChildren="false"
+            android:clipToPadding="false"
             android:gravity="center_vertical"
             android:minHeight="56dp"
             android:orientation="horizontal"
@@ -56,6 +69,7 @@
             android:paddingBottom="16dp">
 
             <View
+                android:id="@+id/eventColorBar"
                 android:layout_width="4dp"
                 android:layout_height="20dp"
                 android:background="?attr/colorPrimary" />
@@ -86,9 +100,20 @@
                     android:visibility="gone" />
             </LinearLayout>
 
+            <!-- 事件照片：显示在文字右侧，最多四张 -->
+            <LinearLayout
+                android:id="@+id/photoContainer"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="12dp"
+                android:clipChildren="false"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:visibility="gone" />
+
         </LinearLayout>
 
-        <!-- 单线分隔 -->
+        <!-- 记录项底部单线分隔 -->
         <View
             android:layout_width="match_parent"
             android:layout_height="1dp"
