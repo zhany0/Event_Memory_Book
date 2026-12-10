@@ -1,0 +1,20 @@
+<lint-module
+    format="1"
+    dir="D:\Android\Project\jishibu\app"
+    name=":app"
+    type="APP"
+    maven="记事簿:app:unspecified"
+    agpVersion="9.5.3"
+    buildFolder="build"
+    bootClassPath="D:\Android\SDK\platforms\android-37.0\android.jar;D:\Android\SDK\build-tools\36.0.0\core-lambda-stubs.jar"
+    javaSourceLevel="11"
+    compileTarget="android-37.0"
+    neverShrinking="true"
+    highlightGradualR8Api="false">
+  <lintOptions
+      abortOnError="true"
+      absolutePaths="true"
+      checkReleaseBuilds="true"
+      explainIssues="true"/>
+  <variant name="release"/>
+</lint-module>

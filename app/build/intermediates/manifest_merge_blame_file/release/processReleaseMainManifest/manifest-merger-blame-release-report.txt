@@ -1,0 +1,230 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.jishibu"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+7-->INJECTED
+8        android:minSdkVersion="24"
+8-->INJECTED
+9        android:targetSdkVersion="37" />
+9-->INJECTED
+10
+11    <!-- Android 10 以下保存照片到相册需要写外部存储权限 -->
+12    <uses-permission
+12-->D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:6:5-8:38
+13        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+13-->D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:7:9-65
+14        android:maxSdkVersion="28" />
+14-->D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:8:9-35
+15
+16    <permission
+16-->[androidx.core:core:1.18.0] C:\Users\23005\.gradle\caches\9.6.0\transforms\c87079b81e28755801b724b869d698fb\transformed\core-1.18.0\AndroidManifest.xml:22:5-24:47
+17        android:name="com.example.jishibu.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+17-->[androidx.core:core:1.18.0] C:\Users\23005\.gradle\caches\9.6.0\transforms\c87079b81e28755801b724b869d698fb\transformed\core-1.18.0\AndroidManifest.xml:23:9-81
+18        android:protectionLevel="signature" />
+18-->[androidx.core:core:1.18.0] C:\Users\23005\.gradle\caches\9.6.0\transforms\c87079b81e28755801b724b869d698fb\transformed\core-1.18.0\AndroidManifest.xml:24:9-44
+19
+20    <uses-permission android:name="com.example.jishibu.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+20-->[androidx.core:core:1.18.0] C:\Users\23005\.gradle\caches\9.6.0\transforms\c87079b81e28755801b724b869d698fb\transformed\core-1.18.0\AndroidManifest.xml:26:5-97
+20-->[androidx.core:core:1.18.0] C:\Users\23005\.gradle\caches\9.6.0\transforms\c87079b81e28755801b724b869d698fb\transformed\core-1.18.0\AndroidManifest.xml:26:22-94
+21
+22    <application
+22-->D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:10:5-78:19
+23        android:allowBackup="true"
+23-->D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:11:9-35
+24        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+24-->[androidx.core:core:1.18.0] C:\Users\23005\.gradle\caches\9.6.0\transforms\c87079b81e28755801b724b869d698fb\transformed\core-1.18.0\AndroidManifest.xml:28:18-86
+25        android:dataExtractionRules="@xml/data_extraction_rules"
+25-->D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:12:9-65
+26        android:extractNativeLibs="false"
+26-->INJECTED
+27        android:fullBackupContent="@xml/backup_rules"
+27-->D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:13:9-54
+28        android:icon="@mipmap/ic_launcher"
+28-->D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:14:9-43
+29        android:label="@string/app_name"
+29-->D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:15:9-41
+30        android:roundIcon="@mipmap/ic_launcher_round"
+30-->D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:16:9-54
+31        android:supportsRtl="true"
+31-->D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:17:9-35
+32        android:theme="@style/Theme.Jishibu" >
+32-->D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:18:9-45
+33        <activity
+33-->D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:19:9-46:20
+34            android:name="com.example.jishibu.MainActivity"
+34-->D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:20:13-41
+35            android:exported="true"
+35-->D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:21:13-36
+36            android:windowSoftInputMode="adjustResize" >
+36-->D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:22:13-55
+37            <intent-filter>
+37-->D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:23:13-27:29
+38                <action android:name="android.intent.action.MAIN" />
+38-->D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:24:17-69
+38-->D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:24:25-66
+39
+40                <category android:name="android.intent.category.LAUNCHER" />
+40-->D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:26:17-77
+40-->D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:26:27-74
+41            </intent-filter>
+42
+43            <!-- 接收从微信 / QQ 等「用其他应用打开」传入的备份包 -->
+44            <intent-filter>
+44-->D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:30:13-37:29
+45                <action android:name="android.intent.action.VIEW" />
+45-->D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:31:17-69
+45-->D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:31:25-66
+46
+47                <category android:name="android.intent.category.DEFAULT" />
+47-->D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:33:17-76
+47-->D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:33:27-73
+48
+49                <data android:mimeType="application/zip" />
+49-->D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:35:17-60
+49-->D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:35:23-57
+50                <data android:mimeType="application/octet-stream" />
+50-->D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:35:17-60
+50-->D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:35:23-57
+51            </intent-filter>
+52            <intent-filter>
+52-->D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:38:13-45:29
+53                <action android:name="android.intent.action.SEND" />
+53-->D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:39:17-69
+53-->D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:39:25-66
+54
+55                <category android:name="android.intent.category.DEFAULT" />
+55-->D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:33:17-76
+55-->D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:33:27-73
+56
+57                <data android:mimeType="application/zip" />
+57-->D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:35:17-60
+57-->D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:35:23-57
+58                <data android:mimeType="application/octet-stream" />
+58-->D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:35:17-60
+58-->D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:35:23-57
+59            </intent-filter>
+60        </activity>
+61
+62        <!-- 桌面组件（2 行 3 列起，可调整大小） -->
+63        <receiver
+63-->D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:49:9-60:20
+64            android:name="com.example.jishibu.EventsWidgetProvider"
+64-->D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:50:13-49
+65            android:exported="true"
+65-->D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:51:13-36
+66            android:label="@string/widget_name" >
+66-->D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:52:13-48
+67            <intent-filter>
+67-->D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:53:13-55:29
+68                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+68-->D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:54:17-84
+68-->D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:54:25-81
+69            </intent-filter>
+70
+71            <meta-data
+71-->D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:57:13-59:62
+72                android:name="android.appwidget.provider"
+72-->D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:58:17-58
+73                android:resource="@xml/events_widget_info" />
+73-->D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:59:17-59
+74        </receiver>
+75
+76        <!-- 桌面组件列表数据源 -->
+77        <service
+77-->D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:63:9-66:72
+78            android:name="com.example.jishibu.EventsWidgetService"
+78-->D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:64:13-48
+79            android:exported="false"
+79-->D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:65:13-37
+80            android:permission="android.permission.BIND_REMOTEVIEWS" />
+80-->D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:66:13-69
+81
+82        <!-- 导出备份时把缓存目录中的文件共享给微信 / QQ / 邮件等应用 -->
+83        <provider
+83-->INJECTED
+84            android:name="androidx.core.content.FileProvider"
+84-->D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:70:13-62
+85            android:authorities="com.example.jishibu.fileprovider"
+85-->INJECTED
+86            android:exported="false"
+86-->D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:72:13-37
+87            android:grantUriPermissions="true" >
+87-->D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:73:13-47
+88            <meta-data
+88-->D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:74:13-76:54
+89                android:name="android.support.FILE_PROVIDER_PATHS"
+89-->D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:75:17-67
+90                android:resource="@xml/file_paths" />
+90-->D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:76:17-51
+91        </provider>
+92        <provider
+92-->[androidx.emoji2:emoji2:1.2.0] C:\Users\23005\.gradle\caches\9.6.0\transforms\66c7344da4b124a5a0aa57481ffcb820\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+93            android:name="androidx.startup.InitializationProvider"
+93-->[androidx.emoji2:emoji2:1.2.0] C:\Users\23005\.gradle\caches\9.6.0\transforms\66c7344da4b124a5a0aa57481ffcb820\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
+94            android:authorities="com.example.jishibu.androidx-startup"
+94-->[androidx.emoji2:emoji2:1.2.0] C:\Users\23005\.gradle\caches\9.6.0\transforms\66c7344da4b124a5a0aa57481ffcb820\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
+95            android:exported="false" >
+95-->[androidx.emoji2:emoji2:1.2.0] C:\Users\23005\.gradle\caches\9.6.0\transforms\66c7344da4b124a5a0aa57481ffcb820\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
+96            <meta-data
+96-->[androidx.emoji2:emoji2:1.2.0] C:\Users\23005\.gradle\caches\9.6.0\transforms\66c7344da4b124a5a0aa57481ffcb820\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+97                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+97-->[androidx.emoji2:emoji2:1.2.0] C:\Users\23005\.gradle\caches\9.6.0\transforms\66c7344da4b124a5a0aa57481ffcb820\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
+98                android:value="androidx.startup" />
+98-->[androidx.emoji2:emoji2:1.2.0] C:\Users\23005\.gradle\caches\9.6.0\transforms\66c7344da4b124a5a0aa57481ffcb820\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
+99            <meta-data
+99-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\23005\.gradle\caches\9.6.0\transforms\30bf628f603994abef654cf96f4ee58f\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
+100                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+100-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\23005\.gradle\caches\9.6.0\transforms\30bf628f603994abef654cf96f4ee58f\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:30:17-78
+101                android:value="androidx.startup" />
+101-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\23005\.gradle\caches\9.6.0\transforms\30bf628f603994abef654cf96f4ee58f\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:31:17-49
+102            <meta-data
+102-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\23005\.gradle\caches\9.6.0\transforms\bef361d7d2e44204a8de35a57173f0f9\transformed\profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
+103                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+103-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\23005\.gradle\caches\9.6.0\transforms\bef361d7d2e44204a8de35a57173f0f9\transformed\profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
+104                android:value="androidx.startup" />
+104-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\23005\.gradle\caches\9.6.0\transforms\bef361d7d2e44204a8de35a57173f0f9\transformed\profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
+105        </provider>
+106
+107        <receiver
+107-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\23005\.gradle\caches\9.6.0\transforms\bef361d7d2e44204a8de35a57173f0f9\transformed\profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
+108            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+108-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\23005\.gradle\caches\9.6.0\transforms\bef361d7d2e44204a8de35a57173f0f9\transformed\profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
+109            android:directBootAware="false"
+109-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\23005\.gradle\caches\9.6.0\transforms\bef361d7d2e44204a8de35a57173f0f9\transformed\profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
+110            android:enabled="true"
+110-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\23005\.gradle\caches\9.6.0\transforms\bef361d7d2e44204a8de35a57173f0f9\transformed\profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
+111            android:exported="true"
+111-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\23005\.gradle\caches\9.6.0\transforms\bef361d7d2e44204a8de35a57173f0f9\transformed\profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
+112            android:permission="android.permission.DUMP" >
+112-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\23005\.gradle\caches\9.6.0\transforms\bef361d7d2e44204a8de35a57173f0f9\transformed\profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
+113            <intent-filter>
+113-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\23005\.gradle\caches\9.6.0\transforms\bef361d7d2e44204a8de35a57173f0f9\transformed\profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
+114                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+114-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\23005\.gradle\caches\9.6.0\transforms\bef361d7d2e44204a8de35a57173f0f9\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
+114-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\23005\.gradle\caches\9.6.0\transforms\bef361d7d2e44204a8de35a57173f0f9\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
+115            </intent-filter>
+116            <intent-filter>
+116-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\23005\.gradle\caches\9.6.0\transforms\bef361d7d2e44204a8de35a57173f0f9\transformed\profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
+117                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+117-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\23005\.gradle\caches\9.6.0\transforms\bef361d7d2e44204a8de35a57173f0f9\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
+117-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\23005\.gradle\caches\9.6.0\transforms\bef361d7d2e44204a8de35a57173f0f9\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
+118            </intent-filter>
+119            <intent-filter>
+119-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\23005\.gradle\caches\9.6.0\transforms\bef361d7d2e44204a8de35a57173f0f9\transformed\profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
+120                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+120-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\23005\.gradle\caches\9.6.0\transforms\bef361d7d2e44204a8de35a57173f0f9\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
+120-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\23005\.gradle\caches\9.6.0\transforms\bef361d7d2e44204a8de35a57173f0f9\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
+121            </intent-filter>
+122            <intent-filter>
+122-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\23005\.gradle\caches\9.6.0\transforms\bef361d7d2e44204a8de35a57173f0f9\transformed\profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
+123                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+123-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\23005\.gradle\caches\9.6.0\transforms\bef361d7d2e44204a8de35a57173f0f9\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
+123-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\23005\.gradle\caches\9.6.0\transforms\bef361d7d2e44204a8de35a57173f0f9\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:25-92
+124            </intent-filter>
+125        </receiver>
+126    </application>
+127
+128</manifest>

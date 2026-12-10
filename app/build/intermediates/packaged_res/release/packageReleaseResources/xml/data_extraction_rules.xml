@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+   Android 12 及以上的数据提取规则。
+   云备份排除照片，避免超过 25MB 上限导致整份备份失败；
+   设备间迁移不限制，仍可连同照片一起搬运。
+-->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="file" path="event_photos/" />
+    </cloud-backup>
+</data-extraction-rules>

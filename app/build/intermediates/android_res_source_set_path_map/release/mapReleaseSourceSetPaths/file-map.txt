@@ -1,0 +1,9 @@
+com.example.jishibu.app-pngs-0 D:\Android\Project\jishibu\app\build\generated\res\pngs\release
+com.example.jishibu.app-updated_navigation_xml-1 D:\Android\Project\jishibu\app\build\generated\updated_navigation_xml\release
+com.example.jishibu.app-packageReleaseResources-2 D:\Android\Project\jishibu\app\build\intermediates\incremental\release\packageReleaseResources\merged.dir
+com.example.jishibu.app-packageReleaseResources-3 D:\Android\Project\jishibu\app\build\intermediates\incremental\release\packageReleaseResources\stripped.dir
+com.example.jishibu.app-merged-not-compiled-resources-4 D:\Android\Project\jishibu\app\build\intermediates\merged-not-compiled-resources\release
+com.example.jishibu.app-release-5 D:\Android\Project\jishibu\app\build\intermediates\merged_res\release\mergeReleaseResources
+com.example.jishibu.app-main-6 D:\Android\Project\jishibu\app\src\main\res
+com.example.jishibu.app-release-7 D:\Android\Project\jishibu\app\src\release\res
+gradleHome-0 C:\Users\23005\.gradle

@@ -1,0 +1,5 @@
+com.example.jishibu.test.app-updated_navigation_xml-0 D:\Android\Project\jishibu\app\build\generated\updated_navigation_xml\debugAndroidTest
+com.example.jishibu.test.app-packageDebugAndroidTestResources-1 D:\Android\Project\jishibu\app\build\intermediates\incremental\debugAndroidTest\packageDebugAndroidTestResources\merged.dir
+com.example.jishibu.test.app-packageDebugAndroidTestResources-2 D:\Android\Project\jishibu\app\build\intermediates\incremental\debugAndroidTest\packageDebugAndroidTestResources\stripped.dir
+com.example.jishibu.test.app-debugAndroidTest-3 D:\Android\Project\jishibu\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources
+gradleHome-0 C:\Users\23005\.gradle

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FileProvider 共享缓存目录中打好的备份包 -->
+<paths>
+    <cache-path name="export" path="export/" />
+</paths>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 桌面组件：上方为可上下滑动的事件列表，底部固定一行「添加事件」按钮 -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_widget"
+    android:paddingStart="8dp"
+    android:paddingTop="6dp"
+    android:paddingEnd="8dp"
+    android:paddingBottom="6dp">
+
+    <!-- 事件列表（集合视图，由 RemoteViewsService 提供数据） -->
+    <ListView
+        android:id="@+id/widgetList"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginBottom="44dp"
+        android:clipToPadding="false"
+        android:divider="@color/widget_divider"
+        android:dividerHeight="1dp"
+        android:scrollbars="none" />
+
+    <!-- 空状态 -->
+    <TextView
+        android:id="@+id/widgetEmpty"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginBottom="44dp"
+        android:gravity="center"
+        android:text="@string/widget_empty"
+        android:textColor="@color/widget_text_secondary"
+        android:textSize="13sp" />
+
+    <!-- 底部一行：添加事件 -->
+    <TextView
+        android:id="@+id/widgetAddEvent"
+        android:layout_width="match_parent"
+        android:layout_height="38dp"
+        android:layout_gravity="bottom"
+        android:background="@drawable/bg_widget_add_event"
+        android:gravity="center"
+        android:text="@string/widget_add_event"
+        android:textColor="@color/widget_text"
+        android:textSize="14sp" />
+
+</FrameLayout>
