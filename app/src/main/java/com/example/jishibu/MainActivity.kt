@@ -8,8 +8,14 @@ import android.content.Intent
 import android.content.pm.PackageManager
 import android.graphics.Bitmap
 import android.graphics.BitmapFactory
+import android.graphics.Canvas
 import android.graphics.Color
+import android.graphics.ColorFilter
 import android.graphics.Matrix
+import android.graphics.Paint
+import android.graphics.Path
+import android.graphics.PixelFormat
+import android.graphics.drawable.Drawable
 import android.graphics.drawable.GradientDrawable
 import android.media.ExifInterface
 import android.net.Uri
@@ -56,6 +62,7 @@ import java.io.File
 import java.util.Calendar
 import java.util.Locale
 import kotlin.math.abs
+import kotlin.math.asin
 import kotlin.math.cos
 import kotlin.math.roundToInt
 import kotlin.math.sin
@@ -558,10 +565,15 @@ class MainActivity : AppCompatActivity() {
     private fun addEventDot(cell: FrameLayout, event: CalendarEvent) {
         // 圆环半径 16dp，色点直径 6dp，外缘 19dp 仍在选中日期 20dp 半径的圆圈内
         val radius = dp(DOT_RING_RADIUS_DP).toDouble()
-        val angle = Math.toRadians(-90.0 + event.colorIndex.coerceIn(0, 11) * 30.0)
+        val angleDeg = -90.0 + event.colorIndex.coerceIn(0, 11) * 30.0
+        val angle = Math.toRadians(angleDeg)
         val dx = (radius * cos(angle)).roundToInt()
         val dy = (radius * sin(angle)).roundToInt()
-        val dot = View(this).apply { background = circleDrawable(eventColor(event)) }
+        val dot = View(this).apply {
+            background = dotDrawable(eventColor(event), DOT_SHAPE_ROUNDNESS)
+            // 水滴尖头默认朝上，旋转后指向日期圆心
+            rotation = (angleDeg - 90.0).toFloat()
+        }
         val params = FrameLayout.LayoutParams(dp(6), dp(6), Gravity.CENTER).apply {
             // 以格子中心为原点偏移，保证同一事件的色点在每个日期上位置一致
             leftMargin = dx
@@ -2599,6 +2611,61 @@ class MainActivity : AppCompatActivity() {
         setColor(color)
     }
 
+    /**
+     * 事件色点背景：roundness 0 为圆形，1 为水滴形（尖角朝上），中间值线性过渡。
+     * 水滴由顶部尖点和一条与圆部相切的圆弧构成，整体保持在 View 边界内。
+     */
+    private fun dotDrawable(color: Int, roundness: Float): Drawable {
+        val t = roundness.coerceIn(0f, 1f)
+        val paint = Paint(Paint.ANTI_ALIAS_FLAG).apply { this.color = color }
+        val path = Path()
+        return object : Drawable() {
+            override fun draw(canvas: Canvas) {
+                val w = bounds.width().toFloat()
+                val h = bounds.height().toFloat()
+                if (w <= 0f || h <= 0f) return
+                if (t <= 0f) {
+                    canvas.drawCircle(w / 2f, h / 2f, w / 2f, paint)
+                    return
+                }
+                // 圆部半径随水滴程度略微收小，底部始终贴合 View 底边
+                val r = (w / 2f) * (1f - 0.2f * t)
+                val cx = w / 2f
+                val cy = h - r
+                if (cy <= r) {
+                    canvas.drawCircle(cx, h / 2f, w / 2f, paint)
+                    return
+                }
+                // 从顶部尖点向圆部作切线，切点上方到尖点用直线，底部用圆弧连接
+                val alpha = asin((r / cy).toDouble())
+                val tangentX = (r * cos(alpha)).toFloat()
+                val tangentY = (r * sin(alpha)).toFloat()
+                path.reset()
+                path.moveTo(cx, 0f)
+                path.lineTo(cx + tangentX, cy - tangentY)
+                path.arcTo(
+                    cx - r, cy - r, cx + r, cy + r,
+                    -Math.toDegrees(alpha).toFloat(),
+                    (180.0 + Math.toDegrees(2.0 * alpha)).toFloat(),
+                    false
+                )
+                path.lineTo(cx, 0f)
+                path.close()
+                canvas.drawPath(path, paint)
+            }
+
+            override fun setAlpha(alpha: Int) {
+                paint.alpha = alpha
+            }
+
+            override fun setColorFilter(colorFilter: ColorFilter?) {
+                paint.colorFilter = colorFilter
+            }
+
+            override fun getOpacity(): Int = PixelFormat.TRANSLUCENT
+        }
+    }
+
     /** 胶囊形背景：圆角半径足够大时自动收为半圆端 */
     private fun capsuleDrawable(color: Int) = GradientDrawable().apply {
         shape = GradientDrawable.RECTANGLE
@@ -2638,6 +2705,9 @@ class MainActivity : AppCompatActivity() {
 
         /** 日期周围事件色点圆环的半径（dp），色点外缘需保持在选中日期圆圈内 */
         private const val DOT_RING_RADIUS_DP = 16
+
+        /** 色点形状圆度：0f 为圆形，1f 为水滴形，中间值线性过渡 */
+        private const val DOT_SHAPE_ROUNDNESS = 0.85f
 
         /** 查看照片时的最大解码边长（px） */
         private const val VIEWER_MAX_PX = 1600

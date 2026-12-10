@@ -1,194 +1,178 @@
 [
     {
-        "merged": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-debug-38:\\mipmap-xxxhdpi_ic_launcher_round.png.flat",
-        "source": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-main-40:\\mipmap-xxxhdpi\\ic_launcher_round.png"
+        "merged": "com.example.jishibu.app-debug-38:/layout_widget_events.xml.flat",
+        "source": "com.example.jishibu.app-main-40:/layout/widget_events.xml"
     },
     {
-        "merged": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-debug-38:\\xml_data_extraction_rules.xml.flat",
-        "source": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-main-40:\\xml\\data_extraction_rules.xml"
+        "merged": "com.example.jishibu.app-debug-38:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.example.jishibu.app-main-40:/mipmap-xhdpi/ic_launcher_round.png"
     },
     {
-        "merged": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-debug-38:\\xml_events_widget_info.xml.flat",
-        "source": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-main-40:\\xml\\events_widget_info.xml"
+        "merged": "com.example.jishibu.app-debug-38:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.example.jishibu.app-main-40:/mipmap-mdpi/ic_launcher.png"
     },
     {
-        "merged": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-debug-38:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
-        "source": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-main-40:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+        "merged": "com.example.jishibu.app-debug-38:/drawable_ic_arrow_drop_down.xml.flat",
+        "source": "com.example.jishibu.app-main-40:/drawable/ic_arrow_drop_down.xml"
     },
     {
-        "merged": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-debug-38:\\drawable_bg_add_full.xml.flat",
-        "source": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-main-40:\\drawable\\bg_add_full.xml"
+        "merged": "com.example.jishibu.app-debug-38:/drawable-nodpi_ic_app_icon.png.flat",
+        "source": "com.example.jishibu.app-main-40:/drawable-nodpi/ic_app_icon.png"
     },
     {
-        "merged": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-debug-38:\\drawable_ic_import.xml.flat",
-        "source": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-main-40:\\drawable\\ic_import.xml"
+        "merged": "com.example.jishibu.app-debug-38:/drawable_ic_export.xml.flat",
+        "source": "com.example.jishibu.app-main-40:/drawable/ic_export.xml"
     },
     {
-        "merged": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-debug-38:\\layout_dialog_month_year_picker.xml.flat",
-        "source": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-main-40:\\layout\\dialog_month_year_picker.xml"
+        "merged": "com.example.jishibu.app-debug-38:/drawable_bg_circle_accent.xml.flat",
+        "source": "com.example.jishibu.app-main-40:/drawable/bg_circle_accent.xml"
     },
     {
-        "merged": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-debug-38:\\xml_backup_rules.xml.flat",
-        "source": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-main-40:\\xml\\backup_rules.xml"
-    },
-    {
-        "merged": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-debug-38:\\mipmap-mdpi_ic_launcher_round.png.flat",
-        "source": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-main-40:\\mipmap-mdpi\\ic_launcher_round.png"
-    },
-    {
-        "merged": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-debug-38:\\drawable_bg_event_content_highlight.xml.flat",
-        "source": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-main-40:\\drawable\\bg_event_content_highlight.xml"
-    },
-    {
-        "merged": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-debug-38:\\drawable_bg_widget.xml.flat",
-        "source": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-main-40:\\drawable\\bg_widget.xml"
-    },
-    {
-        "merged": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-debug-38:\\drawable_ic_menu.xml.flat",
-        "source": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-main-40:\\drawable\\ic_menu.xml"
-    },
-    {
-        "merged": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-debug-38:\\drawable_ic_arrow_drop_down.xml.flat",
-        "source": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-main-40:\\drawable\\ic_arrow_drop_down.xml"
-    },
-    {
-        "merged": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-debug-38:\\layout_item_chip.xml.flat",
-        "source": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-main-40:\\layout\\item_chip.xml"
-    },
-    {
-        "merged": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-debug-38:\\drawable_bg_widget_add_one.xml.flat",
-        "source": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-main-40:\\drawable\\bg_widget_add_one.xml"
-    },
-    {
-        "merged": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-debug-38:\\mipmap-hdpi_ic_launcher_round.png.flat",
-        "source": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-main-40:\\mipmap-hdpi\\ic_launcher_round.png"
-    },
-    {
-        "merged": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-debug-38:\\mipmap-xxhdpi_ic_launcher.png.flat",
-        "source": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-main-40:\\mipmap-xxhdpi\\ic_launcher.png"
-    },
-    {
-        "merged": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-debug-38:\\drawable_bg_chip.xml.flat",
-        "source": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-main-40:\\drawable\\bg_chip.xml"
-    },
-    {
-        "merged": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-debug-38:\\layout_item_year.xml.flat",
-        "source": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-main-40:\\layout\\item_year.xml"
-    },
-    {
-        "merged": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-debug-38:\\drawable_ic_chevron_left.xml.flat",
-        "source": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-main-40:\\drawable\\ic_chevron_left.xml"
-    },
-    {
-        "merged": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-debug-38:\\layout_item_event_action.xml.flat",
-        "source": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-main-40:\\layout\\item_event_action.xml"
-    },
-    {
-        "merged": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-debug-38:\\drawable_ic_close.xml.flat",
-        "source": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-main-40:\\drawable\\ic_close.xml"
-    },
-    {
-        "merged": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-debug-38:\\layout_item_event.xml.flat",
-        "source": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-main-40:\\layout\\item_event.xml"
-    },
-    {
-        "merged": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-debug-38:\\drawable_ic_export.xml.flat",
-        "source": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-main-40:\\drawable\\ic_export.xml"
-    },
-    {
-        "merged": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-debug-38:\\layout_activity_main.xml.flat",
-        "source": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-main-40:\\layout\\activity_main.xml"
-    },
-    {
-        "merged": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-debug-38:\\drawable_bg_action_button.xml.flat",
-        "source": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-main-40:\\drawable\\bg_action_button.xml"
-    },
-    {
-        "merged": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-debug-38:\\mipmap-xxhdpi_ic_launcher_round.png.flat",
-        "source": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-main-40:\\mipmap-xxhdpi\\ic_launcher_round.png"
+        "merged": "com.example.jishibu.app-debug-38:/drawable_ic_menu.xml.flat",
+        "source": "com.example.jishibu.app-main-40:/drawable/ic_menu.xml"
     },
     {
         "merged": "com.example.jishibu.app-debug-38:/layout_item_event_action.xml.flat",
         "source": "com.example.jishibu.app-main-40:/layout/item_event_action.xml"
     },
     {
-        "merged": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-debug-38:\\drawable_bg_event_row.xml.flat",
-        "source": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-main-40:\\drawable\\bg_event_row.xml"
+        "merged": "com.example.jishibu.app-debug-38:/xml_backup_rules.xml.flat",
+        "source": "com.example.jishibu.app-main-40:/xml/backup_rules.xml"
     },
     {
-        "merged": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-debug-38:\\drawable_bg_event_swipe_menu.xml.flat",
-        "source": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-main-40:\\drawable\\bg_event_swipe_menu.xml"
+        "merged": "com.example.jishibu.app-debug-38:/layout_widget_event_item.xml.flat",
+        "source": "com.example.jishibu.app-main-40:/layout/widget_event_item.xml"
     },
     {
-        "merged": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-debug-38:\\xml_file_paths.xml.flat",
-        "source": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-main-40:\\xml\\file_paths.xml"
+        "merged": "com.example.jishibu.app-debug-38:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.example.jishibu.app-main-40:/mipmap-hdpi/ic_launcher_round.png"
     },
     {
-        "merged": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-debug-38:\\drawable_bg_action_capsule.xml.flat",
-        "source": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-main-40:\\drawable\\bg_action_capsule.xml"
+        "merged": "com.example.jishibu.app-debug-38:/drawable_bg_event_content_highlight.xml.flat",
+        "source": "com.example.jishibu.app-main-40:/drawable/bg_event_content_highlight.xml"
     },
     {
-        "merged": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-debug-38:\\drawable_bg_event_content.xml.flat",
-        "source": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-main-40:\\drawable\\bg_event_content.xml"
+        "merged": "com.example.jishibu.app-debug-38:/layout_dialog_month_year_picker.xml.flat",
+        "source": "com.example.jishibu.app-main-40:/layout/dialog_month_year_picker.xml"
     },
     {
-        "merged": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-debug-38:\\mipmap-xxxhdpi_ic_launcher.png.flat",
-        "source": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-main-40:\\mipmap-xxxhdpi\\ic_launcher.png"
+        "merged": "com.example.jishibu.app-debug-38:/layout_activity_main.xml.flat",
+        "source": "com.example.jishibu.app-main-40:/layout/activity_main.xml"
     },
     {
-        "merged": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-debug-38:\\mipmap-hdpi_ic_launcher.png.flat",
-        "source": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-main-40:\\mipmap-hdpi\\ic_launcher.png"
+        "merged": "com.example.jishibu.app-debug-38:/drawable_bg_event_content.xml.flat",
+        "source": "com.example.jishibu.app-main-40:/drawable/bg_event_content.xml"
     },
     {
-        "merged": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-debug-38:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
-        "source": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-main-40:\\mipmap-anydpi-v26\\ic_launcher.xml"
+        "merged": "com.example.jishibu.app-debug-38:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.example.jishibu.app-main-40:/mipmap-xxhdpi/ic_launcher.png"
     },
     {
-        "merged": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-debug-38:\\drawable_ic_add.xml.flat",
-        "source": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-main-40:\\drawable\\ic_add.xml"
+        "merged": "com.example.jishibu.app-debug-38:/drawable_bg_widget_add_one_done.xml.flat",
+        "source": "com.example.jishibu.app-main-40:/drawable/bg_widget_add_one_done.xml"
     },
     {
-        "merged": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-debug-38:\\mipmap-xhdpi_ic_launcher_round.png.flat",
-        "source": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-main-40:\\mipmap-xhdpi\\ic_launcher_round.png"
+        "merged": "com.example.jishibu.app-debug-38:/drawable_bg_widget_add_event.xml.flat",
+        "source": "com.example.jishibu.app-main-40:/drawable/bg_widget_add_event.xml"
     },
     {
-        "merged": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-debug-38:\\drawable_bg_circle_accent.xml.flat",
-        "source": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-main-40:\\drawable\\bg_circle_accent.xml"
+        "merged": "com.example.jishibu.app-debug-38:/drawable_bg_action_button.xml.flat",
+        "source": "com.example.jishibu.app-main-40:/drawable/bg_action_button.xml"
     },
     {
-        "merged": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-debug-38:\\drawable_bg_widget_add_one_done.xml.flat",
-        "source": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-main-40:\\drawable\\bg_widget_add_one_done.xml"
+        "merged": "com.example.jishibu.app-debug-38:/drawable_bg_add_full.xml.flat",
+        "source": "com.example.jishibu.app-main-40:/drawable/bg_add_full.xml"
     },
     {
-        "merged": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-debug-38:\\mipmap-mdpi_ic_launcher.png.flat",
-        "source": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-main-40:\\mipmap-mdpi\\ic_launcher.png"
+        "merged": "com.example.jishibu.app-debug-38:/drawable_ic_close.xml.flat",
+        "source": "com.example.jishibu.app-main-40:/drawable/ic_close.xml"
     },
     {
-        "merged": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-debug-38:\\layout_widget_events.xml.flat",
-        "source": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-main-40:\\layout\\widget_events.xml"
+        "merged": "com.example.jishibu.app-debug-38:/drawable_bg_chip.xml.flat",
+        "source": "com.example.jishibu.app-main-40:/drawable/bg_chip.xml"
     },
     {
-        "merged": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-debug-38:\\drawable-nodpi_ic_app_icon.png.flat",
-        "source": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-main-40:\\drawable-nodpi\\ic_app_icon.png"
+        "merged": "com.example.jishibu.app-debug-38:/drawable_ic_chevron_left.xml.flat",
+        "source": "com.example.jishibu.app-main-40:/drawable/ic_chevron_left.xml"
     },
     {
-        "merged": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-debug-38:\\drawable_bg_widget_add_event.xml.flat",
-        "source": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-main-40:\\drawable\\bg_widget_add_event.xml"
+        "merged": "com.example.jishibu.app-debug-38:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.example.jishibu.app-main-40:/mipmap-anydpi-v26/ic_launcher_round.xml"
     },
     {
-        "merged": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-debug-38:\\layout_widget_event_item.xml.flat",
-        "source": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-main-40:\\layout\\widget_event_item.xml"
+        "merged": "com.example.jishibu.app-debug-38:/drawable_bg_action_capsule.xml.flat",
+        "source": "com.example.jishibu.app-main-40:/drawable/bg_action_capsule.xml"
+    },
+    {
+        "merged": "com.example.jishibu.app-debug-38:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "com.example.jishibu.app-main-40:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.jishibu.app-debug-38:/layout_item_chip.xml.flat",
+        "source": "com.example.jishibu.app-main-40:/layout/item_chip.xml"
+    },
+    {
+        "merged": "com.example.jishibu.app-debug-38:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "com.example.jishibu.app-main-40:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.jishibu.app-debug-38:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.example.jishibu.app-main-40:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.jishibu.app-debug-38:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.example.jishibu.app-main-40:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.jishibu.app-debug-38:/xml_data_extraction_rules.xml.flat",
+        "source": "com.example.jishibu.app-main-40:/xml/data_extraction_rules.xml"
     },
     {
         "merged": "com.example.jishibu.app-debug-38:/layout_item_event.xml.flat",
         "source": "com.example.jishibu.app-main-40:/layout/item_event.xml"
     },
     {
-        "merged": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-debug-38:\\drawable_ic_chevron_right.xml.flat",
-        "source": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-main-40:\\drawable\\ic_chevron_right.xml"
+        "merged": "com.example.jishibu.app-debug-38:/xml_file_paths.xml.flat",
+        "source": "com.example.jishibu.app-main-40:/xml/file_paths.xml"
     },
     {
-        "merged": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-debug-38:\\mipmap-xhdpi_ic_launcher.png.flat",
-        "source": "C:\\Users\\23005\\.gradle\\daemon\\9.6.0\\com.example.jishibu.app-main-40:\\mipmap-xhdpi\\ic_launcher.png"
+        "merged": "com.example.jishibu.app-debug-38:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.example.jishibu.app-main-40:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.jishibu.app-debug-38:/drawable_bg_widget_add_one.xml.flat",
+        "source": "com.example.jishibu.app-main-40:/drawable/bg_widget_add_one.xml"
+    },
+    {
+        "merged": "com.example.jishibu.app-debug-38:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.jishibu.app-main-40:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.jishibu.app-debug-38:/layout_item_year.xml.flat",
+        "source": "com.example.jishibu.app-main-40:/layout/item_year.xml"
+    },
+    {
+        "merged": "com.example.jishibu.app-debug-38:/drawable_bg_widget.xml.flat",
+        "source": "com.example.jishibu.app-main-40:/drawable/bg_widget.xml"
+    },
+    {
+        "merged": "com.example.jishibu.app-debug-38:/xml_events_widget_info.xml.flat",
+        "source": "com.example.jishibu.app-main-40:/xml/events_widget_info.xml"
+    },
+    {
+        "merged": "com.example.jishibu.app-debug-38:/drawable_ic_chevron_right.xml.flat",
+        "source": "com.example.jishibu.app-main-40:/drawable/ic_chevron_right.xml"
+    },
+    {
+        "merged": "com.example.jishibu.app-debug-38:/drawable_ic_import.xml.flat",
+        "source": "com.example.jishibu.app-main-40:/drawable/ic_import.xml"
+    },
+    {
+        "merged": "com.example.jishibu.app-debug-38:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.example.jishibu.app-main-40:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.jishibu.app-debug-38:/drawable_ic_add.xml.flat",
+        "source": "com.example.jishibu.app-main-40:/drawable/ic_add.xml"
     }
 ]
