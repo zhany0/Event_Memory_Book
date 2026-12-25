@@ -349,12 +349,12 @@ attr:compatShadowEnabled:2130968879 reachable from style:Widget_Design_BottomNav
 attr:constraintSet:2130968881 reachable from int[] androidx.constraintlayout.widget.R$styleable.ConstraintLayout_Layout
 attr:constraint_referenced_ids:2130968884 reachable from int[] androidx.constraintlayout.widget.R$styleable.ConstraintLayout_Layout
 attr:constraint_referenced_tags:2130968885 reachable from int[] androidx.constraintlayout.widget.R$styleable.Constraint
-attr:constraints:2130968886 reachable from int[] androidx.constraintlayout.widget.R$styleable.Variant
+attr:constraints:2130968886 reachable from int[] androidx.constraintlayout.widget.R$styleable.State
 attr:contentDescription:2130968888 reachable from int[] androidx.appcompat.R$styleable.MenuItem
 attr:contentInsetEnd:2130968889 reachable from style:Base_Widget_AppCompat_ActionBar:2131820739
-attr:contentInsetEndWithActions:2130968890 reachable from int[] androidx.appcompat.R$styleable.Toolbar
-attr:contentInsetLeft:2130968891 reachable from int[] androidx.appcompat.R$styleable.Toolbar
-attr:contentInsetRight:2130968892 reachable from int[] androidx.appcompat.R$styleable.Toolbar
+attr:contentInsetEndWithActions:2130968890 reachable from int[] androidx.appcompat.R$styleable.ActionBar
+attr:contentInsetLeft:2130968891 reachable from int[] androidx.appcompat.R$styleable.ActionBar
+attr:contentInsetRight:2130968892 reachable from int[] androidx.appcompat.R$styleable.ActionBar
 attr:contentInsetStart:2130968893 reachable from style:Base_Widget_AppCompat_ActionBar:2131820739
 attr:contentInsetStartWithNavigation:2130968894 reachable from style:Base_Widget_AppCompat_ActionBar:2131820739
 attr:contentPadding:2130968895 reachable from Non shrunken dex code
@@ -725,7 +725,7 @@ attr:listPreferredItemPaddingEnd:2130969285 reachable from style:Base_V7_Theme_A
 attr:listPreferredItemPaddingLeft:2130969286 reachable from style:Base_V7_Theme_AppCompat_Light:2131820733
 attr:listPreferredItemPaddingRight:2130969287 reachable from style:Base_V7_Theme_AppCompat_Light:2131820733
 attr:listPreferredItemPaddingStart:2130969288 reachable from style:Base_V7_Theme_AppCompat_Light:2131820733
-attr:logo:2130969289 reachable from int[] androidx.appcompat.R$styleable.Toolbar
+attr:logo:2130969289 reachable from int[] androidx.appcompat.R$styleable.ActionBar
 attr:logoAdjustViewBounds:2130969290 reachable from Non shrunken dex code
 attr:logoDescription:2130969291 reachable from int[] androidx.appcompat.R$styleable.Toolbar
 attr:logoScaleType:2130969292 reachable from Non shrunken dex code
@@ -974,7 +974,7 @@ attr:subheaderInsetEnd:2130969592 reachable from style:Widget_Design_NavigationV
 attr:subheaderInsetStart:2130969593 reachable from style:Widget_Design_NavigationView:2131821365
 attr:subheaderTextAppearance:2130969594 reachable from style:Widget_Material3_NavigationView:2131821494
 attr:submitBackground:2130969595 reachable from style:Base_Widget_AppCompat_SearchView:2131820787
-attr:subtitle:2130969596 reachable from int[] androidx.appcompat.R$styleable.Toolbar
+attr:subtitle:2130969596 reachable from int[] androidx.appcompat.R$styleable.ActionBar
 attr:subtitleCentered:2130969597 reachable from Non shrunken dex code
 attr:subtitleTextAppearance:2130969598 reachable from style:Base_V7_Widget_AppCompat_Toolbar:2131820738
 attr:subtitleTextColor:2130969599 reachable from style:Widget_MaterialComponents_Toolbar:2131821655
@@ -2155,9 +2155,9 @@ dimen:m3_sys_state_hover_state_layer_opacity:2131165717 reachable from dimen:m3_
 dimen:m3_sys_state_pressed_state_layer_opacity:2131165718 reachable from dimen:m3_comp_text_button_pressed_state_layer_opacity:2131165592
 dimen:m3_timepicker_window_elevation:2131165720 reachable from style:ThemeOverlay_Material3_MaterialTimePicker:2131821229
 dimen:material_bottom_sheet_max_width:2131165722 reachable from style:Widget_MaterialComponents_BottomSheet:2131821553
-dimen:material_clock_display_height:2131165723 reachable from res/layout/material_time_input.xml
+dimen:material_clock_display_height:2131165723 reachable from res/layout/material_time_chip.xml
 dimen:material_clock_display_padding:2131165724 reachable from res/layout/material_clock_display_divider.xml
-dimen:material_clock_display_width:2131165725 reachable from res/layout/material_time_input.xml
+dimen:material_clock_display_width:2131165725 reachable from res/layout/material_time_chip.xml
 dimen:material_clock_face_margin_top:2131165726 reachable from res/layout/material_timepicker_dialog.xml
 dimen:material_clock_hand_center_dot_radius:2131165727 reachable from Non shrunken dex code
 dimen:material_clock_hand_padding:2131165728 reachable from Non shrunken dex code
@@ -2231,33 +2231,33 @@ dimen:mtrl_btn_z:2131165801 reachable from res/animator/mtrl_btn_state_list_anim
 dimen:mtrl_calendar_action_confirm_button_min_width:2131165802 reachable from res/layout/mtrl_picker_actions.xml
 dimen:mtrl_calendar_action_height:2131165803 reachable from res/layout/mtrl_picker_actions.xml
 dimen:mtrl_calendar_action_padding:2131165804 reachable from res/layout/mtrl_picker_actions.xml
-dimen:mtrl_calendar_bottom_padding:2131165805 reachable from Non shrunken dex code
-dimen:mtrl_calendar_content_padding:2131165806 reachable from res/layout/mtrl_picker_fullscreen.xml
+dimen:mtrl_calendar_bottom_padding:2131165805 reachable from res/layout/mtrl_picker_dialog.xml
+dimen:mtrl_calendar_content_padding:2131165806 reachable from res/layout/mtrl_picker_dialog.xml
 dimen:mtrl_calendar_day_corner:2131165807 reachable from style:ShapeAppearanceOverlay_MaterialComponents_MaterialCalendar_Day:2131820944
 dimen:mtrl_calendar_day_height:2131165808 reachable from style:Widget_MaterialComponents_MaterialCalendar_Day:2131821589
 dimen:mtrl_calendar_day_horizontal_padding:2131165809 reachable from style:Widget_MaterialComponents_MaterialCalendar_Day:2131821589
 dimen:mtrl_calendar_day_today_stroke:2131165810 reachable from style:Widget_MaterialComponents_MaterialCalendar_Day_Today:2131821592
 dimen:mtrl_calendar_day_vertical_padding:2131165811 reachable from style:Widget_MaterialComponents_MaterialCalendar_Day:2131821589
 dimen:mtrl_calendar_day_width:2131165812 reachable from style:Widget_MaterialComponents_MaterialCalendar_Day:2131821589
-dimen:mtrl_calendar_days_of_week_height:2131165813 reachable from res/layout/mtrl_calendar_day_of_week.xml
+dimen:mtrl_calendar_days_of_week_height:2131165813 reachable from res/layout/mtrl_calendar_days_of_week.xml
 dimen:mtrl_calendar_dialog_background_inset:2131165814 reachable from Non shrunken dex code
 dimen:mtrl_calendar_header_content_padding:2131165815 reachable from res/layout-land/mtrl_picker_header_dialog.xml
 dimen:mtrl_calendar_header_content_padding_fullscreen:2131165816 reachable from res/layout/mtrl_picker_header_fullscreen.xml
-dimen:mtrl_calendar_header_divider_thickness:2131165817 reachable from res/layout/mtrl_picker_header_fullscreen.xml
+dimen:mtrl_calendar_header_divider_thickness:2131165817 reachable from res/layout-land/mtrl_picker_header_dialog.xml
 dimen:mtrl_calendar_header_height:2131165818 reachable from style:Widget_MaterialComponents_MaterialCalendar_HeaderLayout:2131821599
 dimen:mtrl_calendar_header_height_fullscreen:2131165819 reachable from style:Widget_MaterialComponents_MaterialCalendar_HeaderLayout_Fullscreen:2131821600
-dimen:mtrl_calendar_header_selection_line_height:2131165820 reachable from res/layout/mtrl_picker_header_fullscreen.xml
-dimen:mtrl_calendar_header_text_padding:2131165821 reachable from res/layout/mtrl_picker_header_fullscreen.xml
+dimen:mtrl_calendar_header_selection_line_height:2131165820 reachable from res/layout/mtrl_picker_header_selection_text.xml
+dimen:mtrl_calendar_header_text_padding:2131165821 reachable from res/layout-land/mtrl_picker_header_dialog.xml
 dimen:mtrl_calendar_header_toggle_margin_bottom:2131165822 reachable from res/layout/mtrl_picker_header_toggle.xml
 dimen:mtrl_calendar_header_toggle_margin_top:2131165823 reachable from res/layout/mtrl_picker_header_toggle.xml
 dimen:mtrl_calendar_landscape_header_width:2131165824 reachable from res/layout-land/mtrl_picker_header_dialog.xml
 dimen:mtrl_calendar_maximum_default_fullscreen_minor_axis:2131165825 reachable from Non shrunken dex code
-dimen:mtrl_calendar_month_horizontal_padding:2131165826 reachable from res/layout/mtrl_calendar_days_of_week.xml
-dimen:mtrl_calendar_month_vertical_padding:2131165827 reachable from Non shrunken dex code
-dimen:mtrl_calendar_navigation_bottom_padding:2131165828 reachable from Non shrunken dex code
-dimen:mtrl_calendar_navigation_height:2131165829 reachable from Non shrunken dex code
-dimen:mtrl_calendar_navigation_top_padding:2131165830 reachable from Non shrunken dex code
-dimen:mtrl_calendar_pre_l_text_clip_padding:2131165831 reachable from res/layout/mtrl_picker_header_fullscreen.xml
+dimen:mtrl_calendar_month_horizontal_padding:2131165826 reachable from res/layout-v26/mtrl_calendar_month.xml
+dimen:mtrl_calendar_month_vertical_padding:2131165827 reachable from res/layout-v26/mtrl_calendar_month.xml
+dimen:mtrl_calendar_navigation_bottom_padding:2131165828 reachable from res/layout/mtrl_calendar_month_navigation.xml
+dimen:mtrl_calendar_navigation_height:2131165829 reachable from res/layout/mtrl_calendar_month_navigation.xml
+dimen:mtrl_calendar_navigation_top_padding:2131165830 reachable from res/layout/mtrl_calendar_month_navigation.xml
+dimen:mtrl_calendar_pre_l_text_clip_padding:2131165831 reachable from res/layout/mtrl_picker_header_selection_text.xml
 dimen:mtrl_calendar_selection_baseline_to_top_fullscreen:2131165832 reachable from res/layout/mtrl_picker_header_fullscreen.xml
 dimen:mtrl_calendar_selection_text_baseline_to_top:2131165835 reachable from res/layout/mtrl_picker_header_selection_text.xml
 dimen:mtrl_calendar_text_input_padding_top:2131165836 reachable from res/layout/mtrl_picker_text_input_date.xml
@@ -2317,7 +2317,7 @@ dimen:mtrl_navigation_rail_default_width:2131165894 reachable from style:Widget_
 dimen:mtrl_navigation_rail_elevation:2131165895 reachable from style:Widget_MaterialComponents_NavigationRailView:2131821613
 dimen:mtrl_navigation_rail_icon_margin:2131165896 reachable from style:Widget_MaterialComponents_NavigationRailView:2131821613
 dimen:mtrl_navigation_rail_icon_size:2131165897 reachable from style:Widget_MaterialComponents_NavigationRailView:2131821613
-dimen:mtrl_navigation_rail_margin:2131165898 reachable from Non shrunken dex code
+dimen:mtrl_navigation_rail_margin:2131165898 reachable from res/layout/mtrl_navigation_rail_item.xml
 dimen:mtrl_navigation_rail_text_bottom_margin:2131165899 reachable from style:Widget_MaterialComponents_NavigationRailView:2131821613
 dimen:mtrl_navigation_rail_text_size:2131165900 reachable from res/layout/mtrl_navigation_rail_item.xml
 dimen:mtrl_progress_circular_inset_medium:2131165903 reachable from style:Widget_MaterialComponents_CircularProgressIndicator:2131821574
@@ -2497,7 +2497,7 @@ drawable:bg_event_content:2131230846 reachable from Non shrunken dex code
 drawable:bg_event_content_highlight:2131230847 reachable from Non shrunken dex code
 drawable:bg_widget:2131230848 reachable from res/layout/widget_events.xml
 drawable:bg_widget_add_event:2131230849 reachable from res/layout/widget_events.xml
-drawable:bg_widget_add_one:2131230850 reachable from Non shrunken dex code
+drawable:bg_widget_add_one:2131230850 reachable from res/layout/widget_event_item.xml
 drawable:bg_widget_add_one_done:2131230851 reachable from Non shrunken dex code
 drawable:btn_checkbox_checked_mtrl:2131230852 reachable from res/drawable/abc_btn_check_material_anim.xml
 drawable:btn_checkbox_checked_to_unchecked_mtrl_animation:2131230853 reachable from res/drawable/abc_btn_check_material_anim.xml
@@ -2531,66 +2531,68 @@ drawable:ic_mtrl_checked_circle:2131230887 reachable from style:Widget_MaterialC
 drawable:ic_mtrl_chip_checked_black:2131230888 reachable from style:Widget_MaterialComponents_Chip_Choice:2131821570
 drawable:ic_mtrl_chip_checked_circle:2131230889 reachable from style:Base_Widget_MaterialComponents_Chip:2131820820
 drawable:ic_mtrl_chip_close_circle:2131230890 reachable from style:Base_Widget_MaterialComponents_Chip:2131820820
-drawable:ic_search_black_24:2131230891 reachable from Non shrunken dex code
-drawable:m3_appbar_background:2131230892 reachable from style:Widget_Material3_Light_ActionBar_Solid:2131821454
-drawable:m3_avd_hide_password:2131230893 reachable from res/drawable/m3_password_eye.xml
-drawable:m3_avd_show_password:2131230894 reachable from res/drawable/m3_password_eye.xml
-drawable:m3_bottom_sheet_drag_handle:2131230895 reachable from style:Widget_Material3_BottomSheet_DragHandle:2131821386
-drawable:m3_password_eye:2131230896 reachable from style:Widget_Material3_TextInputLayout_OutlinedBox:2131821526
-drawable:m3_popupmenu_background_overlay:2131230897 reachable from style:Base_V14_Theme_Material3_Light:2131820686
-drawable:m3_radiobutton_ripple:2131230898 reachable from style:Widget_Material3_CompoundButton_RadioButton:2131821431
-drawable:m3_selection_control_ripple:2131230899 reachable from style:Widget_Material3_CompoundButton_CheckBox:2131821429
-drawable:m3_tabs_background:2131230900 reachable from style:Widget_Material3_TabLayout:2131821515
-drawable:m3_tabs_line_indicator:2131230901 reachable from style:Base_Widget_Material3_TabLayout_Secondary:2131820817
-drawable:m3_tabs_rounded_line_indicator:2131230902 reachable from style:Base_Widget_Material3_TabLayout:2131820815
-drawable:material_cursor_drawable:2131230904 reachable from res/layout/material_time_input.xml
-drawable:material_ic_calendar_black_24dp:2131230905 reachable from Non shrunken dex code
-drawable:material_ic_clear_black_24dp:2131230906 reachable from res/layout/mtrl_picker_header_fullscreen.xml
-drawable:material_ic_edit_black_24dp:2131230907 reachable from Non shrunken dex code
-drawable:material_ic_keyboard_arrow_left_black_24dp:2131230908 reachable from drawable:material_ic_keyboard_arrow_previous_black_24dp:2131230910
-drawable:material_ic_keyboard_arrow_next_black_24dp:2131230909 reachable from res/layout/mtrl_calendar_month_navigation.xml
-drawable:material_ic_keyboard_arrow_previous_black_24dp:2131230910 reachable from res/layout/mtrl_calendar_month_navigation.xml
-drawable:material_ic_keyboard_arrow_right_black_24dp:2131230911 reachable from drawable:material_ic_keyboard_arrow_previous_black_24dp:2131230910
-drawable:material_ic_menu_arrow_down_black_24dp:2131230912 reachable from res/layout/mtrl_calendar_month_navigation.xml
-drawable:mtrl_checkbox_button:2131230915 reachable from Non shrunken dex code
-drawable:mtrl_checkbox_button_checked_unchecked:2131230916 reachable from res/drawable/mtrl_checkbox_button.xml
-drawable:mtrl_checkbox_button_icon:2131230917 reachable from Non shrunken dex code
-drawable:mtrl_checkbox_button_icon_checked_indeterminate:2131230918 reachable from res/drawable/mtrl_checkbox_button_icon.xml
-drawable:mtrl_checkbox_button_icon_checked_unchecked:2131230919 reachable from res/drawable/mtrl_checkbox_button_icon.xml
-drawable:mtrl_checkbox_button_icon_indeterminate_checked:2131230920 reachable from res/drawable/mtrl_checkbox_button_icon.xml
-drawable:mtrl_checkbox_button_icon_indeterminate_unchecked:2131230921 reachable from res/drawable/mtrl_checkbox_button_icon.xml
-drawable:mtrl_checkbox_button_icon_unchecked_checked:2131230922 reachable from res/drawable/mtrl_checkbox_button_icon.xml
-drawable:mtrl_checkbox_button_icon_unchecked_indeterminate:2131230923 reachable from res/drawable/mtrl_checkbox_button_icon.xml
-drawable:mtrl_checkbox_button_unchecked_checked:2131230924 reachable from res/drawable/mtrl_checkbox_button.xml
-drawable:mtrl_dialog_background:2131230925 reachable from style:Base_ThemeOverlay_MaterialComponents_Dialog:2131820677
-drawable:mtrl_dropdown_arrow:2131230926 reachable from Non shrunken dex code
-drawable:mtrl_ic_arrow_drop_down:2131230927 reachable from res/drawable/mtrl_dropdown_arrow.xml
-drawable:mtrl_ic_arrow_drop_up:2131230928 reachable from res/drawable/mtrl_dropdown_arrow.xml
-drawable:mtrl_ic_cancel:2131230929 reachable from Non shrunken dex code
-drawable:mtrl_ic_check_mark:2131230930 reachable from res/drawable/mtrl_checkbox_button_icon.xml
-drawable:mtrl_ic_checkbox_checked:2131230931 reachable from res/drawable/mtrl_checkbox_button.xml
-drawable:mtrl_ic_checkbox_unchecked:2131230932 reachable from res/drawable/mtrl_checkbox_button.xml
-drawable:mtrl_ic_error:2131230933 reachable from style:Base_Widget_MaterialComponents_TextInputLayout:2131820830
-drawable:mtrl_ic_indeterminate:2131230934 reachable from res/drawable/mtrl_checkbox_button_icon.xml
-drawable:mtrl_navigation_bar_item_background:2131230935 reachable from Non shrunken dex code
-drawable:mtrl_popupmenu_background:2131230936 reachable from style:Base_V14_Theme_MaterialComponents_Light_Bridge:2131820695
-drawable:mtrl_popupmenu_background_overlay:2131230937 reachable from style:Base_V14_Theme_MaterialComponents_Bridge:2131820691
-drawable:mtrl_switch_thumb:2131230938 reachable from style:Widget_Material3_CompoundButton_MaterialSwitch:2131821430
-drawable:mtrl_switch_thumb_checked:2131230939 reachable from res/drawable/mtrl_switch_thumb.xml
-drawable:mtrl_switch_thumb_checked_pressed:2131230940 reachable from res/drawable/mtrl_switch_thumb.xml
-drawable:mtrl_switch_thumb_checked_unchecked:2131230941 reachable from res/drawable/mtrl_switch_thumb.xml
-drawable:mtrl_switch_thumb_pressed:2131230942 reachable from res/drawable/mtrl_switch_thumb.xml
-drawable:mtrl_switch_thumb_pressed_checked:2131230943 reachable from res/drawable/mtrl_switch_thumb.xml
-drawable:mtrl_switch_thumb_pressed_unchecked:2131230944 reachable from res/drawable/mtrl_switch_thumb.xml
-drawable:mtrl_switch_thumb_unchecked:2131230945 reachable from res/drawable/mtrl_switch_thumb.xml
-drawable:mtrl_switch_thumb_unchecked_checked:2131230946 reachable from res/drawable/mtrl_switch_thumb.xml
-drawable:mtrl_switch_thumb_unchecked_pressed:2131230947 reachable from res/drawable/mtrl_switch_thumb.xml
-drawable:mtrl_switch_track:2131230948 reachable from style:Widget_Material3_CompoundButton_MaterialSwitch:2131821430
-drawable:mtrl_switch_track_decoration:2131230949 reachable from style:Widget_Material3_CompoundButton_MaterialSwitch:2131821430
-drawable:mtrl_tabs_default_indicator:2131230950 reachable from style:Base_Widget_Design_TabLayout:2131820797
-drawable:navigation_empty_icon:2131230951 reachable from Non shrunken dex code
-drawable:tooltip_frame_dark:2131230966 reachable from style:Base_V7_Theme_AppCompat_Light:2131820733
-drawable:tooltip_frame_light:2131230967 reachable from style:Base_V7_Theme_AppCompat:2131820731
+drawable:ic_notification:2131230891 reachable from Non shrunken dex code
+drawable:ic_notifications:2131230892 reachable from res/layout/activity_main.xml
+drawable:ic_search_black_24:2131230893 reachable from Non shrunken dex code
+drawable:m3_appbar_background:2131230894 reachable from style:Widget_Material3_Light_ActionBar_Solid:2131821454
+drawable:m3_avd_hide_password:2131230895 reachable from res/drawable/m3_password_eye.xml
+drawable:m3_avd_show_password:2131230896 reachable from res/drawable/m3_password_eye.xml
+drawable:m3_bottom_sheet_drag_handle:2131230897 reachable from style:Widget_Material3_BottomSheet_DragHandle:2131821386
+drawable:m3_password_eye:2131230898 reachable from style:Widget_Material3_TextInputLayout_OutlinedBox:2131821526
+drawable:m3_popupmenu_background_overlay:2131230899 reachable from style:Base_V14_Theme_Material3_Light:2131820686
+drawable:m3_radiobutton_ripple:2131230900 reachable from style:Widget_Material3_CompoundButton_RadioButton:2131821431
+drawable:m3_selection_control_ripple:2131230901 reachable from style:Widget_Material3_CompoundButton_CheckBox:2131821429
+drawable:m3_tabs_background:2131230902 reachable from style:Widget_Material3_TabLayout:2131821515
+drawable:m3_tabs_line_indicator:2131230903 reachable from style:Base_Widget_Material3_TabLayout_Secondary:2131820817
+drawable:m3_tabs_rounded_line_indicator:2131230904 reachable from style:Base_Widget_Material3_TabLayout:2131820815
+drawable:material_cursor_drawable:2131230906 reachable from res/layout/material_time_input.xml
+drawable:material_ic_calendar_black_24dp:2131230907 reachable from Non shrunken dex code
+drawable:material_ic_clear_black_24dp:2131230908 reachable from res/layout/mtrl_picker_header_fullscreen.xml
+drawable:material_ic_edit_black_24dp:2131230909 reachable from Non shrunken dex code
+drawable:material_ic_keyboard_arrow_left_black_24dp:2131230910 reachable from drawable:material_ic_keyboard_arrow_previous_black_24dp:2131230912
+drawable:material_ic_keyboard_arrow_next_black_24dp:2131230911 reachable from res/layout/mtrl_calendar_month_navigation.xml
+drawable:material_ic_keyboard_arrow_previous_black_24dp:2131230912 reachable from res/layout/mtrl_calendar_month_navigation.xml
+drawable:material_ic_keyboard_arrow_right_black_24dp:2131230913 reachable from drawable:material_ic_keyboard_arrow_previous_black_24dp:2131230912
+drawable:material_ic_menu_arrow_down_black_24dp:2131230914 reachable from res/layout/mtrl_calendar_month_navigation.xml
+drawable:mtrl_checkbox_button:2131230917 reachable from Non shrunken dex code
+drawable:mtrl_checkbox_button_checked_unchecked:2131230918 reachable from Non shrunken dex code
+drawable:mtrl_checkbox_button_icon:2131230919 reachable from Non shrunken dex code
+drawable:mtrl_checkbox_button_icon_checked_indeterminate:2131230920 reachable from res/drawable/mtrl_checkbox_button_icon.xml
+drawable:mtrl_checkbox_button_icon_checked_unchecked:2131230921 reachable from res/drawable/mtrl_checkbox_button_icon.xml
+drawable:mtrl_checkbox_button_icon_indeterminate_checked:2131230922 reachable from res/drawable/mtrl_checkbox_button_icon.xml
+drawable:mtrl_checkbox_button_icon_indeterminate_unchecked:2131230923 reachable from res/drawable/mtrl_checkbox_button_icon.xml
+drawable:mtrl_checkbox_button_icon_unchecked_checked:2131230924 reachable from res/drawable/mtrl_checkbox_button_icon.xml
+drawable:mtrl_checkbox_button_icon_unchecked_indeterminate:2131230925 reachable from res/drawable/mtrl_checkbox_button_icon.xml
+drawable:mtrl_checkbox_button_unchecked_checked:2131230926 reachable from res/drawable/mtrl_checkbox_button.xml
+drawable:mtrl_dialog_background:2131230927 reachable from style:Base_ThemeOverlay_MaterialComponents_Dialog:2131820677
+drawable:mtrl_dropdown_arrow:2131230928 reachable from Non shrunken dex code
+drawable:mtrl_ic_arrow_drop_down:2131230929 reachable from res/drawable/mtrl_dropdown_arrow.xml
+drawable:mtrl_ic_arrow_drop_up:2131230930 reachable from res/drawable/mtrl_dropdown_arrow.xml
+drawable:mtrl_ic_cancel:2131230931 reachable from Non shrunken dex code
+drawable:mtrl_ic_check_mark:2131230932 reachable from res/drawable/mtrl_checkbox_button_icon.xml
+drawable:mtrl_ic_checkbox_checked:2131230933 reachable from res/drawable/mtrl_checkbox_button_checked_unchecked.xml
+drawable:mtrl_ic_checkbox_unchecked:2131230934 reachable from res/drawable/mtrl_checkbox_button.xml
+drawable:mtrl_ic_error:2131230935 reachable from style:Base_Widget_MaterialComponents_TextInputLayout:2131820830
+drawable:mtrl_ic_indeterminate:2131230936 reachable from res/drawable/mtrl_checkbox_button_icon.xml
+drawable:mtrl_navigation_bar_item_background:2131230937 reachable from Non shrunken dex code
+drawable:mtrl_popupmenu_background:2131230938 reachable from style:Base_V14_Theme_MaterialComponents_Light_Bridge:2131820695
+drawable:mtrl_popupmenu_background_overlay:2131230939 reachable from style:Base_V14_Theme_MaterialComponents_Bridge:2131820691
+drawable:mtrl_switch_thumb:2131230940 reachable from style:Widget_Material3_CompoundButton_MaterialSwitch:2131821430
+drawable:mtrl_switch_thumb_checked:2131230941 reachable from res/drawable/mtrl_switch_thumb.xml
+drawable:mtrl_switch_thumb_checked_pressed:2131230942 reachable from res/drawable/mtrl_switch_thumb.xml
+drawable:mtrl_switch_thumb_checked_unchecked:2131230943 reachable from res/drawable/mtrl_switch_thumb.xml
+drawable:mtrl_switch_thumb_pressed:2131230944 reachable from res/drawable/mtrl_switch_thumb.xml
+drawable:mtrl_switch_thumb_pressed_checked:2131230945 reachable from res/drawable/mtrl_switch_thumb.xml
+drawable:mtrl_switch_thumb_pressed_unchecked:2131230946 reachable from res/drawable/mtrl_switch_thumb.xml
+drawable:mtrl_switch_thumb_unchecked:2131230947 reachable from res/drawable/mtrl_switch_thumb.xml
+drawable:mtrl_switch_thumb_unchecked_checked:2131230948 reachable from res/drawable/mtrl_switch_thumb.xml
+drawable:mtrl_switch_thumb_unchecked_pressed:2131230949 reachable from res/drawable/mtrl_switch_thumb.xml
+drawable:mtrl_switch_track:2131230950 reachable from style:Widget_Material3_CompoundButton_MaterialSwitch:2131821430
+drawable:mtrl_switch_track_decoration:2131230951 reachable from style:Widget_Material3_CompoundButton_MaterialSwitch:2131821430
+drawable:mtrl_tabs_default_indicator:2131230952 reachable from style:Base_Widget_Design_TabLayout:2131820797
+drawable:navigation_empty_icon:2131230953 reachable from Non shrunken dex code
+drawable:tooltip_frame_dark:2131230968 reachable from style:Base_V7_Theme_AppCompat_Light:2131820733
+drawable:tooltip_frame_light:2131230969 reachable from style:Base_V7_Theme_AppCompat:2131820731
 id:accessibility_action_clickable_span:2131296271 reachable from from dex
 id:accessibility_custom_action_0:2131296272 reachable from from dex
 id:accessibility_custom_action_1:2131296273 reachable from from dex
@@ -2641,221 +2643,232 @@ id:btnAddEvent:2131296354 reachable from Non shrunken dex code
 id:btnAddPhoto:2131296355 reachable from Non shrunken dex code
 id:btnAddToday:2131296356 reachable from res/layout/item_event_action.xml
 id:btnCloseDrawer:2131296357 reachable from Non shrunken dex code
-id:btnDelete:2131296358 reachable from Non shrunken dex code
+id:btnDelete:2131296358 reachable from res/layout/item_event_action.xml
 id:btnDeleteRecord:2131296359 reachable from Non shrunken dex code
 id:btnExport:2131296360 reachable from Non shrunken dex code
 id:btnHighlight:2131296361 reachable from Non shrunken dex code
 id:btnImport:2131296362 reachable from Non shrunken dex code
 id:btnMenu:2131296363 reachable from Non shrunken dex code
 id:btnNextMonth:2131296364 reachable from Non shrunken dex code
-id:btnPrevMonth:2131296365 reachable from Non shrunken dex code
-id:btnRemark:2131296366 reachable from Non shrunken dex code
-id:btnRename:2131296367 reachable from Non shrunken dex code
-id:btnToday:2131296368 reachable from Non shrunken dex code
-id:buttonPanel:2131296369 reachable from res/layout/abc_alert_dialog_button_bar_material.xml
-id:calendarPager:2131296371 reachable from Non shrunken dex code
-id:cancel_button:2131296373 reachable from res/layout/mtrl_picker_header_fullscreen.xml
-id:checkbox:2131296383 reachable from res/layout/abc_list_menu_item_checkbox.xml
-id:checked:2131296384 reachable from res/drawable/mtrl_switch_thumb.xml
-id:chipContainer:2131296385 reachable from Non shrunken dex code
-id:chipScroll:2131296386 reachable from res/layout/activity_main.xml
-id:circle_center:2131296388 reachable from res/layout/material_radial_view_group.xml
-id:confirm_button:2131296396 reachable from Non shrunken dex code
-id:container:2131296398 reachable from res/layout/m3_side_sheet_dialog.xml
-id:content:2131296399 reachable from res/layout/abc_cascading_menu_item_layout.xml
-id:contentPanel:2131296400 reachable from res/layout/abc_alert_dialog_material.xml
-id:coordinator:2131296403 reachable from res/layout/m3_side_sheet_dialog.xml
-id:custom:2131296408 reachable from res/layout/abc_alert_dialog_material.xml
-id:customPanel:2131296409 reachable from res/layout/abc_alert_dialog_material.xml
-id:date_picker_actions:2131296411 reachable from res/layout/mtrl_picker_actions.xml
-id:decor_content_parent:2131296414 reachable from res/layout/abc_screen_toolbar.xml
-id:design_bottom_sheet:2131296418 reachable from Non shrunken dex code
-id:design_menu_item_action_area:2131296419 reachable from res/layout/design_navigation_menu_item.xml
-id:design_menu_item_action_area_stub:2131296420 reachable from res/layout/design_navigation_menu_item.xml
-id:design_menu_item_text:2131296421 reachable from Non shrunken dex code
-id:design_navigation_view:2131296422 reachable from res/layout/design_navigation_menu.xml
-id:drawerMenu:2131296439 reachable from Non shrunken dex code
-id:drawerRoot:2131296440 reachable from res/layout/activity_main.xml
-id:drawerScrim:2131296441 reachable from Non shrunken dex code
-id:edit_query:2131296448 reachable from res/layout/abc_search_dropdown_item_icons_2line.xml
-id:eventColorBar:2131296456 reachable from Non shrunken dex code
-id:expanded_menu:2131296459 reachable from res/layout/abc_expanded_menu_layout.xml
-id:fragment_container_view_tag:2131296474 reachable from from dex
-id:fullscreen_header:2131296476 reachable from res/layout/mtrl_picker_header_fullscreen.xml
-id:gridDays:2131296482 reachable from Non shrunken dex code
-id:gridDaysNext:2131296483 reachable from Non shrunken dex code
-id:gridDaysPrev:2131296484 reachable from Non shrunken dex code
-id:gridMonths:2131296485 reachable from res/layout/dialog_month_year_picker.xml
-id:group_divider:2131296486 reachable from res/layout/abc_cascading_menu_item_layout.xml
-id:header_title:2131296489 reachable from Non shrunken dex code
-id:icon:2131296496 reachable from res/layout/abc_list_menu_item_icon.xml
-id:indeterminate:2131296504 reachable from Non shrunken dex code
-id:is_pooling_container_tag:2131296508 reachable from from dex
-id:m3_side_sheet:2131296523 reachable from res/layout/m3_side_sheet_dialog.xml
-id:main:2131296524 reachable from Non shrunken dex code
-id:masked:2131296526 reachable from res/drawable/design_password_eye.xml
-id:material_clock_display:2131296529 reachable from res/layout/material_clock_display.xml
-id:material_clock_display_and_toggle:2131296530 reachable from res/layout-land/material_timepicker.xml
-id:material_clock_face:2131296531 reachable from res/layout/material_clockface_view.xml
-id:material_clock_hand:2131296532 reachable from res/layout/material_clockface_view.xml
-id:material_clock_level:2131296533 reachable from Non shrunken dex code
-id:material_clock_period_am_button:2131296534 reachable from res/layout-land/material_clock_period_toggle_land.xml
-id:material_clock_period_pm_button:2131296535 reachable from res/layout-land/material_clock_period_toggle_land.xml
-id:material_clock_period_toggle:2131296536 reachable from res/layout-land/material_clock_period_toggle_land.xml
-id:material_hour_text_input:2131296537 reachable from res/layout/material_timepicker_textinput_display.xml
-id:material_hour_tv:2131296538 reachable from res/layout/material_clock_display.xml
-id:material_label:2131296539 reachable from res/layout/material_time_input.xml
-id:material_minute_text_input:2131296540 reachable from res/layout/material_timepicker_textinput_display.xml
-id:material_minute_tv:2131296541 reachable from res/layout/material_clock_display.xml
-id:material_textinput_timepicker:2131296542 reachable from res/layout/material_timepicker_dialog.xml
-id:material_timepicker_cancel_button:2131296543 reachable from res/layout/material_timepicker_dialog.xml
-id:material_timepicker_container:2131296544 reachable from res/layout-land/material_timepicker.xml
-id:material_timepicker_mode_button:2131296545 reachable from res/layout/material_timepicker_dialog.xml
-id:material_timepicker_ok_button:2131296546 reachable from res/layout/material_timepicker_dialog.xml
-id:material_timepicker_view:2131296547 reachable from res/layout/material_timepicker_dialog.xml
-id:material_value_index:2131296548 reachable from Non shrunken dex code
-id:message:2131296550 reachable from res/layout/abc_tooltip.xml
-id:month_grid:2131296553 reachable from Non shrunken dex code
-id:month_navigation_bar:2131296554 reachable from res/layout/mtrl_calendar_month_navigation.xml
-id:month_navigation_fragment_toggle:2131296555 reachable from Non shrunken dex code
-id:month_navigation_next:2131296556 reachable from Non shrunken dex code
-id:month_navigation_previous:2131296557 reachable from Non shrunken dex code
-id:month_title:2131296558 reachable from Non shrunken dex code
-id:mtrl_anchor_parent:2131296560 reachable from Non shrunken dex code
-id:mtrl_calendar_day_selector_frame:2131296561 reachable from Non shrunken dex code
-id:mtrl_calendar_days_of_week:2131296562 reachable from res/layout/mtrl_calendar_days_of_week.xml
-id:mtrl_calendar_frame:2131296563 reachable from res/layout/mtrl_picker_fullscreen.xml
-id:mtrl_calendar_main_pane:2131296564 reachable from Non shrunken dex code
-id:mtrl_calendar_months:2131296565 reachable from res/layout/mtrl_calendar_months.xml
-id:mtrl_calendar_selection_frame:2131296566 reachable from res/layout/mtrl_calendar_horizontal.xml
-id:mtrl_calendar_text_input_frame:2131296567 reachable from res/layout/mtrl_picker_text_input_date.xml
-id:mtrl_calendar_year_selector_frame:2131296568 reachable from Non shrunken dex code
-id:mtrl_card_checked_layer_id:2131296569 reachable from Non shrunken dex code
-id:mtrl_child_content_container:2131296570 reachable from Non shrunken dex code
-id:mtrl_internal_children_alpha_tag:2131296571 reachable from Non shrunken dex code
-id:mtrl_motion_snapshot_view:2131296572 reachable from Non shrunken dex code
-id:mtrl_picker_fullscreen:2131296573 reachable from res/layout/mtrl_picker_fullscreen.xml
-id:mtrl_picker_header:2131296574 reachable from res/layout-land/mtrl_picker_header_dialog.xml
-id:mtrl_picker_header_selection_text:2131296575 reachable from res/layout/mtrl_picker_header_fullscreen.xml
-id:mtrl_picker_header_title_and_selection:2131296576 reachable from res/layout/mtrl_picker_header_fullscreen.xml
-id:mtrl_picker_header_toggle:2131296577 reachable from res/layout/mtrl_picker_header_toggle.xml
-id:mtrl_picker_text_input_date:2131296578 reachable from Non shrunken dex code
-id:mtrl_picker_text_input_range_end:2131296579 reachable from res/layout/mtrl_picker_text_input_date_range.xml
-id:mtrl_picker_text_input_range_start:2131296580 reachable from res/layout/mtrl_picker_text_input_date_range.xml
-id:mtrl_picker_title_text:2131296581 reachable from res/layout/mtrl_picker_header_fullscreen.xml
-id:navigation_bar_item_active_indicator_view:2131296584 reachable from res/layout/design_bottom_navigation_item.xml
-id:navigation_bar_item_icon_container:2131296585 reachable from res/layout/design_bottom_navigation_item.xml
-id:navigation_bar_item_icon_view:2131296586 reachable from res/layout/design_bottom_navigation_item.xml
-id:navigation_bar_item_labels_group:2131296587 reachable from res/layout/design_bottom_navigation_item.xml
-id:navigation_bar_item_large_label_view:2131296588 reachable from Non shrunken dex code
-id:navigation_bar_item_small_label_view:2131296589 reachable from res/layout/design_bottom_navigation_item.xml
-id:navigation_header_container:2131296590 reachable from res/layout/design_navigation_item_header.xml
-id:off:2131296602 reachable from res/drawable/abc_btn_radio_material_anim.xml
-id:on:2131296603 reachable from res/drawable/abc_btn_radio_material_anim.xml
-id:open_search_bar_text_view:2131296605 reachable from res/layout/mtrl_search_bar.xml
-id:open_search_view_background:2131296606 reachable from Non shrunken dex code
-id:open_search_view_clear_button:2131296607 reachable from res/layout/mtrl_search_view.xml
-id:open_search_view_content_container:2131296608 reachable from Non shrunken dex code
-id:open_search_view_divider:2131296609 reachable from res/layout/mtrl_search_view.xml
-id:open_search_view_dummy_toolbar:2131296610 reachable from Non shrunken dex code
-id:open_search_view_edit_text:2131296611 reachable from Non shrunken dex code
-id:open_search_view_header_container:2131296612 reachable from Non shrunken dex code
-id:open_search_view_root:2131296613 reachable from Non shrunken dex code
-id:open_search_view_scrim:2131296614 reachable from res/layout/mtrl_search_view.xml
-id:open_search_view_search_prefix:2131296615 reachable from Non shrunken dex code
-id:open_search_view_status_bar_spacer:2131296616 reachable from res/layout/mtrl_search_view.xml
-id:open_search_view_toolbar:2131296617 reachable from Non shrunken dex code
-id:open_search_view_toolbar_container:2131296618 reachable from Non shrunken dex code
-id:parentPanel:2131296625 reachable from res/layout/abc_alert_dialog_material.xml
-id:photoContainer:2131296633 reachable from Non shrunken dex code
-id:pooling_container_listener_holder_tag:2131296635 reachable from from dex
-id:pressed:2131296638 reachable from res/drawable/mtrl_switch_thumb.xml
-id:radio:2131296641 reachable from res/layout/abc_list_menu_item_radio.xml
-id:report_drawn:2131296644 reachable from from dex
-id:row_index_key:2131296651 reachable from Non shrunken dex code
-id:rvEvents:2131296652 reachable from Non shrunken dex code
-id:rvYears:2131296653 reachable from res/layout/dialog_month_year_picker.xml
-id:save_overlay_view:2131296655 reachable from from dex
-id:scrollIndicatorDown:2131296660 reachable from res/layout/abc_alert_dialog_material.xml
-id:scrollIndicatorUp:2131296661 reachable from res/layout/abc_alert_dialog_material.xml
-id:scrollView:2131296662 reachable from res/layout/abc_alert_dialog_material.xml
-id:search_badge:2131296664 reachable from res/layout/abc_search_view.xml
-id:search_bar:2131296665 reachable from res/layout/abc_search_view.xml
-id:search_button:2131296666 reachable from res/layout/abc_search_view.xml
-id:search_close_btn:2131296667 reachable from res/layout/abc_search_view.xml
-id:search_edit_frame:2131296668 reachable from res/layout/abc_search_view.xml
-id:search_go_btn:2131296669 reachable from res/layout/abc_search_view.xml
-id:search_mag_icon:2131296670 reachable from res/layout/abc_search_view.xml
-id:search_plate:2131296671 reachable from res/layout/abc_search_view.xml
-id:search_src_text:2131296672 reachable from res/layout/abc_search_view.xml
-id:search_voice_btn:2131296673 reachable from res/layout/abc_search_view.xml
-id:select_dialog_listview:2131296674 reachable from res/layout/abc_select_dialog_material.xml
-id:selection_type:2131296676 reachable from Non shrunken dex code
-id:shortcut:2131296679 reachable from res/layout/abc_list_menu_item_layout.xml
-id:snackbar_action:2131296687 reachable from res/layout/mtrl_layout_snackbar_include.xml
-id:snackbar_text:2131296688 reachable from res/layout/mtrl_layout_snackbar_include.xml
-id:spacer:2131296692 reachable from res/layout/abc_alert_dialog_button_bar_material.xml
-id:special_effects_controller_view_tag:2131296693 reachable from from dex
-id:split_action_bar:2131296695 reachable from from dex
-id:submenuarrow:2131296712 reachable from res/layout/abc_cascading_menu_item_layout.xml
-id:submit_area:2131296713 reachable from res/layout/abc_search_view.xml
-id:swipeContent:2131296715 reachable from Non shrunken dex code
-id:swipeMenu:2131296716 reachable from Non shrunken dex code
-id:swipeRow:2131296717 reachable from Non shrunken dex code
-id:tag_accessibility_actions:2131296719 reachable from from dex
-id:tag_accessibility_clickable_spans:2131296720 reachable from from dex
-id:tag_accessibility_heading:2131296721 reachable from from dex
-id:tag_accessibility_pane_title:2131296722 reachable from from dex
-id:tag_compat_insets_dispatch:2131296723 reachable from from dex
-id:tag_on_apply_window_listener:2131296724 reachable from from dex
-id:tag_on_receive_content_listener:2131296725 reachable from from dex
-id:tag_on_receive_content_mime_types:2131296726 reachable from from dex
-id:tag_screen_reader_focusable:2131296727 reachable from from dex
-id:tag_state_description:2131296728 reachable from from dex
-id:tag_system_bar_state_monitor:2131296729 reachable from int androidx.core.R$id.tag_system_bar_state_monitor
-id:tag_unhandled_key_event_manager:2131296731 reachable from from dex
-id:tag_unhandled_key_listeners:2131296732 reachable from from dex
-id:tag_window_insets_animation_callback:2131296733 reachable from from dex
-id:textSpacerNoButtons:2131296737 reachable from res/layout/abc_alert_dialog_material.xml
-id:textSpacerNoTitle:2131296738 reachable from res/layout/abc_alert_dialog_material.xml
-id:text_input_end_icon:2131296741 reachable from Non shrunken dex code
-id:text_input_error_icon:2131296742 reachable from Non shrunken dex code
-id:text_input_start_icon:2131296743 reachable from res/layout/design_text_input_start_icon.xml
-id:textinput_counter:2131296744 reachable from Non shrunken dex code
-id:textinput_error:2131296745 reachable from Non shrunken dex code
-id:textinput_helper_text:2131296746 reachable from Non shrunken dex code
-id:textinput_placeholder:2131296747 reachable from Non shrunken dex code
-id:textinput_prefix_text:2131296748 reachable from Non shrunken dex code
-id:textinput_suffix_text:2131296749 reachable from Non shrunken dex code
-id:title:2131296751 reachable from res/layout/abc_dialog_title_material.xml
-id:titleDividerNoCustom:2131296752 reachable from res/layout-watch-v20/abc_alert_dialog_title_material.xml
-id:title_template:2131296753 reachable from res/layout-watch-v20/abc_alert_dialog_title_material.xml
-id:topPanel:2131296756 reachable from res/layout-watch-v20/abc_alert_dialog_title_material.xml
-id:touch_outside:2131296757 reachable from res/layout/m3_side_sheet_dialog.xml
-id:transition_current_scene:2131296760 reachable from from dex
-id:tvChipText:2131296766 reachable from res/layout/item_chip.xml
-id:tvConfirmDelete:2131296767 reachable from Non shrunken dex code
-id:tvEventEmpty:2131296768 reachable from Non shrunken dex code
-id:tvEventText:2131296769 reachable from res/layout/item_event.xml
-id:tvEventTitle:2131296770 reachable from Non shrunken dex code
-id:tvMonthTitle:2131296771 reachable from Non shrunken dex code
-id:tvNote:2131296772 reachable from Non shrunken dex code
-id:unchecked:2131296773 reachable from res/drawable/mtrl_switch_thumb.xml
-id:view_offset_helper:2131296779 reachable from Non shrunken dex code
-id:view_tree_lifecycle_owner:2131296782 reachable from from dex
-id:view_tree_navigation_event_dispatcher_owner:2131296783 reachable from from dex
-id:view_tree_on_back_pressed_dispatcher_owner:2131296784 reachable from from dex
-id:view_tree_saved_state_registry_owner:2131296785 reachable from from dex
-id:view_tree_view_model_store_owner:2131296786 reachable from from dex
-id:visible:2131296787 reachable from res/drawable/design_password_eye.xml
-id:visible_removing_fragment_view_tag:2131296788 reachable from from dex
-id:weekdayRow:2131296789 reachable from Non shrunken dex code
-id:widgetAddEvent:2131296791 reachable from res/layout/widget_events.xml
-id:widgetAddOne:2131296792 reachable from Non shrunken dex code
-id:widgetEmpty:2131296793 reachable from res/layout/widget_events.xml
-id:widgetEventName:2131296794 reachable from Non shrunken dex code
-id:widgetList:2131296795 reachable from res/layout/widget_events.xml
-id:with_icon:2131296797 reachable from res/drawable/mtrl_switch_thumb.xml
+id:btnNotificationSettings:2131296365 reachable from Non shrunken dex code
+id:btnPrevMonth:2131296366 reachable from Non shrunken dex code
+id:btnRemark:2131296367 reachable from Non shrunken dex code
+id:btnReminderExpand:2131296368 reachable from Non shrunken dex code
+id:btnReminderTime:2131296369 reachable from Non shrunken dex code
+id:btnRename:2131296370 reachable from res/layout/item_event_action.xml
+id:btnToday:2131296371 reachable from Non shrunken dex code
+id:buttonPanel:2131296372 reachable from res/layout/abc_alert_dialog_button_bar_material.xml
+id:calendarPager:2131296374 reachable from Non shrunken dex code
+id:cancel_button:2131296376 reachable from Non shrunken dex code
+id:checkbox:2131296386 reachable from res/layout/abc_list_menu_item_checkbox.xml
+id:checked:2131296387 reachable from res/drawable/mtrl_switch_thumb.xml
+id:chipContainer:2131296388 reachable from res/layout/activity_main.xml
+id:chipScroll:2131296389 reachable from Non shrunken dex code
+id:circle_center:2131296391 reachable from Non shrunken dex code
+id:confirm_button:2131296399 reachable from res/layout/mtrl_picker_actions.xml
+id:container:2131296401 reachable from res/layout/m3_side_sheet_dialog.xml
+id:content:2131296402 reachable from res/layout/abc_cascading_menu_item_layout.xml
+id:contentPanel:2131296403 reachable from res/layout/abc_alert_dialog_material.xml
+id:coordinator:2131296406 reachable from res/layout/m3_side_sheet_dialog.xml
+id:custom:2131296411 reachable from res/layout/abc_alert_dialog_material.xml
+id:customPanel:2131296412 reachable from res/layout/abc_alert_dialog_material.xml
+id:date_picker_actions:2131296414 reachable from res/layout/mtrl_picker_actions.xml
+id:decor_content_parent:2131296417 reachable from res/layout/abc_screen_toolbar.xml
+id:design_bottom_sheet:2131296421 reachable from Non shrunken dex code
+id:design_menu_item_action_area:2131296422 reachable from res/layout/design_navigation_menu_item.xml
+id:design_menu_item_action_area_stub:2131296423 reachable from Non shrunken dex code
+id:design_menu_item_text:2131296424 reachable from Non shrunken dex code
+id:design_navigation_view:2131296425 reachable from res/layout/design_navigation_menu.xml
+id:drawerMenu:2131296442 reachable from Non shrunken dex code
+id:drawerRoot:2131296443 reachable from res/layout/activity_main.xml
+id:drawerScrim:2131296444 reachable from Non shrunken dex code
+id:edit_query:2131296451 reachable from res/layout/abc_search_dropdown_item_icons_2line.xml
+id:eventColorBar:2131296459 reachable from res/layout/item_event.xml
+id:expanded_menu:2131296462 reachable from res/layout/abc_expanded_menu_layout.xml
+id:fragment_container_view_tag:2131296477 reachable from from dex
+id:fullscreen_header:2131296479 reachable from res/layout/mtrl_picker_header_fullscreen.xml
+id:gridDays:2131296485 reachable from Non shrunken dex code
+id:gridDaysNext:2131296486 reachable from res/layout/activity_main.xml
+id:gridDaysPrev:2131296487 reachable from Non shrunken dex code
+id:gridMonths:2131296488 reachable from Non shrunken dex code
+id:group_divider:2131296489 reachable from res/layout/abc_cascading_menu_item_layout.xml
+id:header_title:2131296492 reachable from Non shrunken dex code
+id:hourSelection:2131296499 reachable from Non shrunken dex code
+id:icon:2131296500 reachable from res/layout/abc_list_menu_item_icon.xml
+id:indeterminate:2131296508 reachable from res/drawable/mtrl_checkbox_button_icon.xml
+id:is_pooling_container_tag:2131296512 reachable from from dex
+id:m3_side_sheet:2131296527 reachable from res/layout/m3_side_sheet_dialog.xml
+id:main:2131296528 reachable from Non shrunken dex code
+id:masked:2131296530 reachable from res/drawable/design_password_eye.xml
+id:material_clock_display:2131296533 reachable from res/layout/material_clock_display.xml
+id:material_clock_display_and_toggle:2131296534 reachable from res/layout-land/material_timepicker.xml
+id:material_clock_face:2131296535 reachable from res/layout/material_clockface_view.xml
+id:material_clock_hand:2131296536 reachable from res/layout/material_clockface_view.xml
+id:material_clock_level:2131296537 reachable from Non shrunken dex code
+id:material_clock_period_am_button:2131296538 reachable from res/layout-land/material_clock_period_toggle_land.xml
+id:material_clock_period_pm_button:2131296539 reachable from res/layout-land/material_clock_period_toggle_land.xml
+id:material_clock_period_toggle:2131296540 reachable from res/layout-land/material_clock_period_toggle_land.xml
+id:material_hour_text_input:2131296541 reachable from res/layout/material_timepicker_textinput_display.xml
+id:material_hour_tv:2131296542 reachable from res/layout/material_clock_display.xml
+id:material_label:2131296543 reachable from res/layout/material_time_input.xml
+id:material_minute_text_input:2131296544 reachable from res/layout/material_timepicker_textinput_display.xml
+id:material_minute_tv:2131296545 reachable from res/layout/material_clock_display.xml
+id:material_textinput_timepicker:2131296546 reachable from res/layout/material_timepicker_dialog.xml
+id:material_timepicker_cancel_button:2131296547 reachable from res/layout/material_timepicker_dialog.xml
+id:material_timepicker_container:2131296548 reachable from res/layout-land/material_timepicker.xml
+id:material_timepicker_mode_button:2131296549 reachable from res/layout/material_timepicker_dialog.xml
+id:material_timepicker_ok_button:2131296550 reachable from res/layout/material_timepicker_dialog.xml
+id:material_timepicker_view:2131296551 reachable from res/layout/material_timepicker_dialog.xml
+id:material_value_index:2131296552 reachable from Non shrunken dex code
+id:message:2131296554 reachable from res/layout/abc_tooltip.xml
+id:minuteSelection:2131296557 reachable from res/layout/dialog_time_wheel_picker.xml
+id:month_grid:2131296558 reachable from res/layout-v26/mtrl_calendar_month.xml
+id:month_navigation_bar:2131296559 reachable from res/layout/mtrl_calendar_month_navigation.xml
+id:month_navigation_fragment_toggle:2131296560 reachable from res/layout/mtrl_calendar_month_navigation.xml
+id:month_navigation_next:2131296561 reachable from res/layout/mtrl_calendar_month_navigation.xml
+id:month_navigation_previous:2131296562 reachable from res/layout/mtrl_calendar_month_navigation.xml
+id:month_title:2131296563 reachable from res/layout/mtrl_calendar_month_labeled.xml
+id:mtrl_anchor_parent:2131296565 reachable from Non shrunken dex code
+id:mtrl_calendar_day_selector_frame:2131296566 reachable from res/layout/mtrl_calendar_horizontal.xml
+id:mtrl_calendar_days_of_week:2131296567 reachable from res/layout/mtrl_calendar_days_of_week.xml
+id:mtrl_calendar_frame:2131296568 reachable from res/layout/mtrl_picker_dialog.xml
+id:mtrl_calendar_main_pane:2131296569 reachable from res/layout/mtrl_picker_dialog.xml
+id:mtrl_calendar_months:2131296570 reachable from res/layout/mtrl_calendar_months.xml
+id:mtrl_calendar_selection_frame:2131296571 reachable from res/layout/mtrl_calendar_horizontal.xml
+id:mtrl_calendar_text_input_frame:2131296572 reachable from res/layout/mtrl_picker_text_input_date.xml
+id:mtrl_calendar_year_selector_frame:2131296573 reachable from res/layout/mtrl_calendar_horizontal.xml
+id:mtrl_card_checked_layer_id:2131296574 reachable from Non shrunken dex code
+id:mtrl_child_content_container:2131296575 reachable from Non shrunken dex code
+id:mtrl_internal_children_alpha_tag:2131296576 reachable from Non shrunken dex code
+id:mtrl_motion_snapshot_view:2131296577 reachable from Non shrunken dex code
+id:mtrl_picker_fullscreen:2131296578 reachable from res/layout/mtrl_picker_fullscreen.xml
+id:mtrl_picker_header:2131296579 reachable from res/layout-land/mtrl_picker_header_dialog.xml
+id:mtrl_picker_header_selection_text:2131296580 reachable from res/layout/mtrl_picker_header_selection_text.xml
+id:mtrl_picker_header_title_and_selection:2131296581 reachable from res/layout-land/mtrl_picker_header_dialog.xml
+id:mtrl_picker_header_toggle:2131296582 reachable from res/layout/mtrl_picker_header_toggle.xml
+id:mtrl_picker_text_input_date:2131296583 reachable from res/layout/mtrl_picker_text_input_date.xml
+id:mtrl_picker_text_input_range_end:2131296584 reachable from res/layout/mtrl_picker_text_input_date_range.xml
+id:mtrl_picker_text_input_range_start:2131296585 reachable from Non shrunken dex code
+id:mtrl_picker_title_text:2131296586 reachable from res/layout/mtrl_picker_header_title_text.xml
+id:navigation_bar_item_active_indicator_view:2131296589 reachable from res/layout/mtrl_navigation_rail_item.xml
+id:navigation_bar_item_icon_container:2131296590 reachable from Non shrunken dex code
+id:navigation_bar_item_icon_view:2131296591 reachable from res/layout/mtrl_navigation_rail_item.xml
+id:navigation_bar_item_labels_group:2131296592 reachable from res/layout/mtrl_navigation_rail_item.xml
+id:navigation_bar_item_large_label_view:2131296593 reachable from res/layout/mtrl_navigation_rail_item.xml
+id:navigation_bar_item_small_label_view:2131296594 reachable from Non shrunken dex code
+id:navigation_header_container:2131296595 reachable from res/layout/design_navigation_item_header.xml
+id:off:2131296607 reachable from res/drawable/abc_btn_radio_material_anim.xml
+id:on:2131296608 reachable from res/drawable/abc_btn_radio_material_anim.xml
+id:open_search_bar_text_view:2131296610 reachable from Non shrunken dex code
+id:open_search_view_background:2131296611 reachable from Non shrunken dex code
+id:open_search_view_clear_button:2131296612 reachable from Non shrunken dex code
+id:open_search_view_content_container:2131296613 reachable from Non shrunken dex code
+id:open_search_view_divider:2131296614 reachable from res/layout/mtrl_search_view.xml
+id:open_search_view_dummy_toolbar:2131296615 reachable from Non shrunken dex code
+id:open_search_view_edit_text:2131296616 reachable from res/layout/mtrl_search_view.xml
+id:open_search_view_header_container:2131296617 reachable from Non shrunken dex code
+id:open_search_view_root:2131296618 reachable from Non shrunken dex code
+id:open_search_view_scrim:2131296619 reachable from Non shrunken dex code
+id:open_search_view_search_prefix:2131296620 reachable from Non shrunken dex code
+id:open_search_view_status_bar_spacer:2131296621 reachable from Non shrunken dex code
+id:open_search_view_toolbar:2131296622 reachable from Non shrunken dex code
+id:open_search_view_toolbar_container:2131296623 reachable from res/layout/mtrl_search_view.xml
+id:parentPanel:2131296630 reachable from res/layout/abc_alert_dialog_material.xml
+id:photoContainer:2131296638 reachable from Non shrunken dex code
+id:pooling_container_listener_holder_tag:2131296640 reachable from from dex
+id:pressed:2131296643 reachable from res/drawable/mtrl_switch_thumb.xml
+id:radio:2131296646 reachable from res/layout/abc_list_menu_item_radio.xml
+id:reminderDetail:2131296649 reachable from Non shrunken dex code
+id:report_drawn:2131296650 reachable from from dex
+id:rowReminder:2131296657 reachable from Non shrunken dex code
+id:row_index_key:2131296658 reachable from Non shrunken dex code
+id:rvEvents:2131296659 reachable from Non shrunken dex code
+id:rvHour:2131296660 reachable from res/layout/dialog_time_wheel_picker.xml
+id:rvMinute:2131296661 reachable from res/layout/dialog_time_wheel_picker.xml
+id:rvYears:2131296662 reachable from res/layout/dialog_month_year_picker.xml
+id:save_overlay_view:2131296664 reachable from from dex
+id:scrollIndicatorDown:2131296669 reachable from res/layout/abc_alert_dialog_material.xml
+id:scrollIndicatorUp:2131296670 reachable from res/layout/abc_alert_dialog_material.xml
+id:scrollView:2131296671 reachable from res/layout/abc_alert_dialog_material.xml
+id:search_badge:2131296673 reachable from res/layout/abc_search_view.xml
+id:search_bar:2131296674 reachable from res/layout/abc_search_view.xml
+id:search_button:2131296675 reachable from res/layout/abc_search_view.xml
+id:search_close_btn:2131296676 reachable from res/layout/abc_search_view.xml
+id:search_edit_frame:2131296677 reachable from res/layout/abc_search_view.xml
+id:search_go_btn:2131296678 reachable from res/layout/abc_search_view.xml
+id:search_mag_icon:2131296679 reachable from res/layout/abc_search_view.xml
+id:search_plate:2131296680 reachable from res/layout/abc_search_view.xml
+id:search_src_text:2131296681 reachable from res/layout/abc_search_view.xml
+id:search_voice_btn:2131296682 reachable from res/layout/abc_search_view.xml
+id:select_dialog_listview:2131296683 reachable from res/layout/abc_select_dialog_material.xml
+id:selection_type:2131296685 reachable from Non shrunken dex code
+id:shortcut:2131296688 reachable from res/layout/abc_list_menu_item_layout.xml
+id:snackbar_action:2131296696 reachable from res/layout/mtrl_layout_snackbar_include.xml
+id:snackbar_text:2131296697 reachable from Non shrunken dex code
+id:spacer:2131296701 reachable from res/layout/abc_alert_dialog_button_bar_material.xml
+id:special_effects_controller_view_tag:2131296702 reachable from from dex
+id:split_action_bar:2131296704 reachable from from dex
+id:submenuarrow:2131296721 reachable from res/layout/abc_cascading_menu_item_layout.xml
+id:submit_area:2131296722 reachable from res/layout/abc_search_view.xml
+id:swipeContent:2131296724 reachable from Non shrunken dex code
+id:swipeMenu:2131296725 reachable from Non shrunken dex code
+id:swipeRow:2131296726 reachable from res/layout/item_event.xml
+id:switchReminder:2131296727 reachable from Non shrunken dex code
+id:tag_accessibility_actions:2131296729 reachable from from dex
+id:tag_accessibility_clickable_spans:2131296730 reachable from from dex
+id:tag_accessibility_heading:2131296731 reachable from from dex
+id:tag_accessibility_pane_title:2131296732 reachable from from dex
+id:tag_compat_insets_dispatch:2131296733 reachable from from dex
+id:tag_on_apply_window_listener:2131296734 reachable from from dex
+id:tag_on_receive_content_listener:2131296735 reachable from from dex
+id:tag_on_receive_content_mime_types:2131296736 reachable from from dex
+id:tag_screen_reader_focusable:2131296737 reachable from from dex
+id:tag_state_description:2131296738 reachable from from dex
+id:tag_system_bar_state_monitor:2131296739 reachable from int androidx.core.R$id.tag_system_bar_state_monitor
+id:tag_unhandled_key_event_manager:2131296741 reachable from from dex
+id:tag_unhandled_key_listeners:2131296742 reachable from from dex
+id:tag_window_insets_animation_callback:2131296743 reachable from from dex
+id:textSpacerNoButtons:2131296747 reachable from res/layout/abc_alert_dialog_material.xml
+id:textSpacerNoTitle:2131296748 reachable from res/layout/abc_alert_dialog_material.xml
+id:text_input_end_icon:2131296751 reachable from Non shrunken dex code
+id:text_input_error_icon:2131296752 reachable from Non shrunken dex code
+id:text_input_start_icon:2131296753 reachable from res/layout/design_text_input_start_icon.xml
+id:textinput_counter:2131296754 reachable from Non shrunken dex code
+id:textinput_error:2131296755 reachable from Non shrunken dex code
+id:textinput_helper_text:2131296756 reachable from Non shrunken dex code
+id:textinput_placeholder:2131296757 reachable from Non shrunken dex code
+id:textinput_prefix_text:2131296758 reachable from Non shrunken dex code
+id:textinput_suffix_text:2131296759 reachable from Non shrunken dex code
+id:title:2131296761 reachable from res/layout/abc_dialog_title_material.xml
+id:titleDividerNoCustom:2131296762 reachable from res/layout-watch-v20/abc_alert_dialog_title_material.xml
+id:title_template:2131296763 reachable from res/layout-watch-v20/abc_alert_dialog_title_material.xml
+id:topPanel:2131296766 reachable from res/layout-watch-v20/abc_alert_dialog_title_material.xml
+id:touch_outside:2131296767 reachable from Non shrunken dex code
+id:transition_current_scene:2131296770 reachable from from dex
+id:tvChipText:2131296776 reachable from res/layout/item_chip.xml
+id:tvConfirmDelete:2131296777 reachable from Non shrunken dex code
+id:tvEventEmpty:2131296778 reachable from res/layout/activity_main.xml
+id:tvEventText:2131296779 reachable from Non shrunken dex code
+id:tvEventTitle:2131296780 reachable from Non shrunken dex code
+id:tvMonthTitle:2131296781 reachable from Non shrunken dex code
+id:tvNote:2131296782 reachable from Non shrunken dex code
+id:tvReminderTime:2131296783 reachable from res/layout/activity_main.xml
+id:unchecked:2131296784 reachable from res/drawable/mtrl_switch_thumb.xml
+id:view_offset_helper:2131296790 reachable from Non shrunken dex code
+id:view_tree_lifecycle_owner:2131296793 reachable from from dex
+id:view_tree_navigation_event_dispatcher_owner:2131296794 reachable from from dex
+id:view_tree_on_back_pressed_dispatcher_owner:2131296795 reachable from from dex
+id:view_tree_saved_state_registry_owner:2131296796 reachable from from dex
+id:view_tree_view_model_store_owner:2131296797 reachable from from dex
+id:visible:2131296798 reachable from res/drawable/design_password_eye.xml
+id:visible_removing_fragment_view_tag:2131296799 reachable from from dex
+id:weekdayRow:2131296800 reachable from Non shrunken dex code
+id:widgetAddEvent:2131296802 reachable from res/layout/widget_events.xml
+id:widgetAddOne:2131296803 reachable from res/layout/widget_event_item.xml
+id:widgetEmpty:2131296804 reachable from res/layout/widget_events.xml
+id:widgetEventName:2131296805 reachable from res/layout/widget_event_item.xml
+id:widgetList:2131296806 reachable from res/layout/widget_events.xml
+id:with_icon:2131296808 reachable from res/drawable/mtrl_switch_thumb.xml
 integer:abc_config_activityDefaultDur:2131361792 reachable from res/anim/abc_grow_fade_in_from_bottom.xml
 integer:abc_config_activityShortDur:2131361793 reachable from res/anim/abc_grow_fade_in_from_bottom.xml
 integer:app_bar_elevation_anim_duration:2131361794 reachable from res/animator-v21/design_appbar_state_list_animator.xml
@@ -2895,7 +2908,7 @@ integer:material_motion_duration_short_2:2131361835 reachable from style:Base_V1
 integer:material_motion_path:2131361836 reachable from style:Base_V14_Theme_MaterialComponents_Light_Bridge:2131820695
 integer:mtrl_btn_anim_delay_ms:2131361838 reachable from res/animator/mtrl_btn_state_list_anim.xml
 integer:mtrl_btn_anim_duration_ms:2131361839 reachable from res/animator/mtrl_btn_state_list_anim.xml
-integer:mtrl_calendar_header_orientation:2131361840 reachable from res/layout/mtrl_picker_header_fullscreen.xml
+integer:mtrl_calendar_header_orientation:2131361840 reachable from res/layout/mtrl_picker_dialog.xml
 integer:mtrl_calendar_selection_text_lines:2131361841 reachable from style:Widget_MaterialComponents_MaterialCalendar_HeaderSelection:2131821601
 integer:mtrl_calendar_year_selector_span:2131361842 reachable from Non shrunken dex code
 integer:mtrl_card_anim_delay_ms:2131361843 reachable from res/animator/mtrl_card_state_list_anim.xml
@@ -2971,67 +2984,68 @@ layout:design_navigation_menu_item:2131492906 reachable from Non shrunken dex co
 layout:design_text_input_end_icon:2131492907 reachable from Non shrunken dex code
 layout:design_text_input_start_icon:2131492908 reachable from Non shrunken dex code
 layout:dialog_month_year_picker:2131492909 reachable from Non shrunken dex code
-layout:item_chip:2131492912 reachable from Non shrunken dex code
-layout:item_event:2131492913 reachable from Non shrunken dex code
-layout:item_event_action:2131492914 reachable from Non shrunken dex code
-layout:item_year:2131492915 reachable from Non shrunken dex code
-layout:m3_alert_dialog:2131492916 reachable from style:MaterialAlertDialog_Material3:2131820835
-layout:m3_alert_dialog_actions:2131492917 reachable from res/layout/m3_alert_dialog.xml
-layout:m3_alert_dialog_title:2131492918 reachable from res/layout/m3_alert_dialog.xml
-layout:m3_auto_complete_simple_item:2131492919 reachable from style:Widget_Material3_AutoCompleteTextView_OutlinedBox:2131821376
-layout:m3_side_sheet_dialog:2131492920 reachable from Non shrunken dex code
-layout:material_chip_input_combo:2131492921 reachable from res/layout/material_timepicker_textinput_display.xml
-layout:material_clock_display:2131492922 reachable from res/layout-land/material_timepicker.xml
-layout:material_clock_display_divider:2131492923 reachable from res/layout/material_clock_display.xml
-layout:material_clock_period_toggle:2131492924 reachable from res/layout/material_timepicker.xml
-layout:material_clock_period_toggle_land:2131492925 reachable from res/layout-land/material_timepicker.xml
-layout:material_clockface_textview:2131492926 reachable from Non shrunken dex code
-layout:material_clockface_view:2131492927 reachable from Non shrunken dex code
-layout:material_radial_view_group:2131492928 reachable from Non shrunken dex code
-layout:material_textinput_timepicker:2131492929 reachable from res/layout/material_timepicker_dialog.xml
-layout:material_time_chip:2131492930 reachable from res/layout/material_clock_display.xml
-layout:material_time_input:2131492931 reachable from Non shrunken dex code
-layout:material_timepicker:2131492932 reachable from Non shrunken dex code
-layout:material_timepicker_dialog:2131492933 reachable from Non shrunken dex code
-layout:material_timepicker_textinput_display:2131492934 reachable from res/layout/material_textinput_timepicker.xml
-layout:mtrl_alert_dialog:2131492935 reachable from style:MaterialAlertDialog_MaterialComponents:2131820845
-layout:mtrl_alert_dialog_actions:2131492936 reachable from res/layout/mtrl_alert_dialog.xml
-layout:mtrl_alert_dialog_title:2131492937 reachable from res/layout/mtrl_alert_dialog.xml
-layout:mtrl_alert_select_dialog_item:2131492938 reachable from style:MaterialAlertDialog_MaterialComponents:2131820845
-layout:mtrl_alert_select_dialog_multichoice:2131492939 reachable from style:MaterialAlertDialog_MaterialComponents:2131820845
-layout:mtrl_alert_select_dialog_singlechoice:2131492940 reachable from style:MaterialAlertDialog_MaterialComponents:2131820845
-layout:mtrl_auto_complete_simple_item:2131492941 reachable from Non shrunken dex code
-layout:mtrl_calendar_day:2131492942 reachable from Non shrunken dex code
-layout:mtrl_calendar_day_of_week:2131492943 reachable from Non shrunken dex code
-layout:mtrl_calendar_days_of_week:2131492944 reachable from res/layout/mtrl_calendar_vertical.xml
-layout:mtrl_calendar_horizontal:2131492945 reachable from Non shrunken dex code
-layout:mtrl_calendar_month:2131492946 reachable from res/layout/mtrl_calendar_month_labeled.xml
-layout:mtrl_calendar_month_labeled:2131492947 reachable from Non shrunken dex code
-layout:mtrl_calendar_month_navigation:2131492948 reachable from res/layout/mtrl_calendar_horizontal.xml
-layout:mtrl_calendar_months:2131492949 reachable from res/layout/mtrl_calendar_vertical.xml
-layout:mtrl_calendar_vertical:2131492950 reachable from Non shrunken dex code
-layout:mtrl_calendar_year:2131492951 reachable from Non shrunken dex code
-layout:mtrl_layout_snackbar:2131492952 reachable from Non shrunken dex code
-layout:mtrl_layout_snackbar_include:2131492953 reachable from Non shrunken dex code
-layout:mtrl_navigation_rail_item:2131492954 reachable from Non shrunken dex code
-layout:mtrl_picker_actions:2131492955 reachable from res/layout/mtrl_picker_dialog.xml
-layout:mtrl_picker_dialog:2131492956 reachable from Non shrunken dex code
-layout:mtrl_picker_fullscreen:2131492957 reachable from Non shrunken dex code
-layout:mtrl_picker_header_dialog:2131492958 reachable from res/layout/mtrl_picker_dialog.xml
-layout:mtrl_picker_header_fullscreen:2131492959 reachable from res/layout/mtrl_picker_fullscreen.xml
-layout:mtrl_picker_header_selection_text:2131492960 reachable from res/layout-land/mtrl_picker_header_dialog.xml
-layout:mtrl_picker_header_title_text:2131492961 reachable from res/layout-land/mtrl_picker_header_dialog.xml
-layout:mtrl_picker_header_toggle:2131492962 reachable from res/layout/mtrl_picker_header_fullscreen.xml
-layout:mtrl_picker_text_input_date:2131492963 reachable from Non shrunken dex code
-layout:mtrl_picker_text_input_date_range:2131492964 reachable from Non shrunken dex code
-layout:mtrl_search_bar:2131492965 reachable from Non shrunken dex code
-layout:mtrl_search_view:2131492966 reachable from Non shrunken dex code
-layout:select_dialog_item_material:2131492973 reachable from style:Base_AlertDialog_AppCompat:2131820555
-layout:select_dialog_multichoice_material:2131492974 reachable from style:Base_AlertDialog_AppCompat:2131820555
-layout:select_dialog_singlechoice_material:2131492975 reachable from style:Base_AlertDialog_AppCompat:2131820555
-layout:support_simple_spinner_dropdown_item:2131492976 reachable from from dex
-layout:widget_event_item:2131492977 reachable from Non shrunken dex code
-layout:widget_events:2131492978 reachable from res/xml/events_widget_info.xml
+layout:dialog_time_wheel_picker:2131492910 reachable from Non shrunken dex code
+layout:item_chip:2131492913 reachable from Non shrunken dex code
+layout:item_event:2131492914 reachable from Non shrunken dex code
+layout:item_event_action:2131492915 reachable from Non shrunken dex code
+layout:item_year:2131492916 reachable from Non shrunken dex code
+layout:m3_alert_dialog:2131492917 reachable from style:MaterialAlertDialog_Material3:2131820835
+layout:m3_alert_dialog_actions:2131492918 reachable from res/layout/m3_alert_dialog.xml
+layout:m3_alert_dialog_title:2131492919 reachable from res/layout/m3_alert_dialog.xml
+layout:m3_auto_complete_simple_item:2131492920 reachable from style:Widget_Material3_AutoCompleteTextView_OutlinedBox:2131821376
+layout:m3_side_sheet_dialog:2131492921 reachable from Non shrunken dex code
+layout:material_chip_input_combo:2131492922 reachable from res/layout/material_timepicker_textinput_display.xml
+layout:material_clock_display:2131492923 reachable from res/layout-land/material_timepicker.xml
+layout:material_clock_display_divider:2131492924 reachable from res/layout/material_clock_display.xml
+layout:material_clock_period_toggle:2131492925 reachable from res/layout/material_timepicker.xml
+layout:material_clock_period_toggle_land:2131492926 reachable from res/layout-land/material_timepicker.xml
+layout:material_clockface_textview:2131492927 reachable from Non shrunken dex code
+layout:material_clockface_view:2131492928 reachable from Non shrunken dex code
+layout:material_radial_view_group:2131492929 reachable from Non shrunken dex code
+layout:material_textinput_timepicker:2131492930 reachable from res/layout/material_timepicker_dialog.xml
+layout:material_time_chip:2131492931 reachable from Non shrunken dex code
+layout:material_time_input:2131492932 reachable from Non shrunken dex code
+layout:material_timepicker:2131492933 reachable from Non shrunken dex code
+layout:material_timepicker_dialog:2131492934 reachable from Non shrunken dex code
+layout:material_timepicker_textinput_display:2131492935 reachable from res/layout/material_textinput_timepicker.xml
+layout:mtrl_alert_dialog:2131492936 reachable from style:MaterialAlertDialog_MaterialComponents:2131820845
+layout:mtrl_alert_dialog_actions:2131492937 reachable from res/layout/mtrl_alert_dialog.xml
+layout:mtrl_alert_dialog_title:2131492938 reachable from res/layout/mtrl_alert_dialog.xml
+layout:mtrl_alert_select_dialog_item:2131492939 reachable from style:MaterialAlertDialog_MaterialComponents:2131820845
+layout:mtrl_alert_select_dialog_multichoice:2131492940 reachable from style:MaterialAlertDialog_MaterialComponents:2131820845
+layout:mtrl_alert_select_dialog_singlechoice:2131492941 reachable from style:MaterialAlertDialog_MaterialComponents:2131820845
+layout:mtrl_auto_complete_simple_item:2131492942 reachable from Non shrunken dex code
+layout:mtrl_calendar_day:2131492943 reachable from Non shrunken dex code
+layout:mtrl_calendar_day_of_week:2131492944 reachable from Non shrunken dex code
+layout:mtrl_calendar_days_of_week:2131492945 reachable from res/layout/mtrl_calendar_vertical.xml
+layout:mtrl_calendar_horizontal:2131492946 reachable from Non shrunken dex code
+layout:mtrl_calendar_month:2131492947 reachable from res/layout/mtrl_calendar_month_labeled.xml
+layout:mtrl_calendar_month_labeled:2131492948 reachable from Non shrunken dex code
+layout:mtrl_calendar_month_navigation:2131492949 reachable from res/layout/mtrl_calendar_horizontal.xml
+layout:mtrl_calendar_months:2131492950 reachable from res/layout/mtrl_calendar_vertical.xml
+layout:mtrl_calendar_vertical:2131492951 reachable from Non shrunken dex code
+layout:mtrl_calendar_year:2131492952 reachable from Non shrunken dex code
+layout:mtrl_layout_snackbar:2131492953 reachable from Non shrunken dex code
+layout:mtrl_layout_snackbar_include:2131492954 reachable from Non shrunken dex code
+layout:mtrl_navigation_rail_item:2131492955 reachable from Non shrunken dex code
+layout:mtrl_picker_actions:2131492956 reachable from res/layout/mtrl_picker_dialog.xml
+layout:mtrl_picker_dialog:2131492957 reachable from Non shrunken dex code
+layout:mtrl_picker_fullscreen:2131492958 reachable from Non shrunken dex code
+layout:mtrl_picker_header_dialog:2131492959 reachable from res/layout/mtrl_picker_dialog.xml
+layout:mtrl_picker_header_fullscreen:2131492960 reachable from res/layout/mtrl_picker_fullscreen.xml
+layout:mtrl_picker_header_selection_text:2131492961 reachable from res/layout-land/mtrl_picker_header_dialog.xml
+layout:mtrl_picker_header_title_text:2131492962 reachable from res/layout-land/mtrl_picker_header_dialog.xml
+layout:mtrl_picker_header_toggle:2131492963 reachable from res/layout-land/mtrl_picker_header_dialog.xml
+layout:mtrl_picker_text_input_date:2131492964 reachable from Non shrunken dex code
+layout:mtrl_picker_text_input_date_range:2131492965 reachable from Non shrunken dex code
+layout:mtrl_search_bar:2131492966 reachable from Non shrunken dex code
+layout:mtrl_search_view:2131492967 reachable from Non shrunken dex code
+layout:select_dialog_item_material:2131492974 reachable from style:Base_AlertDialog_AppCompat:2131820555
+layout:select_dialog_multichoice_material:2131492975 reachable from style:Base_AlertDialog_AppCompat:2131820555
+layout:select_dialog_singlechoice_material:2131492976 reachable from style:Base_AlertDialog_AppCompat:2131820555
+layout:support_simple_spinner_dropdown_item:2131492977 reachable from from dex
+layout:widget_event_item:2131492978 reachable from Non shrunken dex code
+layout:widget_events:2131492979 reachable from res/xml/events_widget_info.xml
 mipmap:ic_launcher:2131623936 reachable from AndroidManifest.xml
 mipmap:ic_launcher_round:2131623937 reachable from AndroidManifest.xml
 plurals:mtrl_badge_content_description:2131689472 reachable from Non shrunken dex code
@@ -3085,159 +3099,174 @@ string:calendar_add:2131755062 reachable from Non shrunken dex code
 string:calendar_add_event_desc:2131755063 reachable from res/layout/activity_main.xml
 string:calendar_add_event_title:2131755064 reachable from Non shrunken dex code
 string:calendar_cancel:2131755065 reachable from Non shrunken dex code
-string:calendar_delete:2131755066 reachable from Non shrunken dex code
-string:calendar_delete_event_message:2131755067 reachable from Non shrunken dex code
-string:calendar_event_already_added:2131755068 reachable from Non shrunken dex code
-string:calendar_event_hint:2131755069 reachable from Non shrunken dex code
-string:calendar_event_name_duplicate:2131755070 reachable from Non shrunken dex code
-string:calendar_event_name_empty:2131755071 reachable from Non shrunken dex code
-string:calendar_events_title:2131755072 reachable from Non shrunken dex code
-string:calendar_month_label:2131755073 reachable from Non shrunken dex code
-string:calendar_month_title:2131755074 reachable from Non shrunken dex code
-string:calendar_next_month:2131755075 reachable from res/layout/activity_main.xml
-string:calendar_no_events:2131755076 reachable from res/layout/activity_main.xml
-string:calendar_photo_delete_confirm:2131755077 reachable from Non shrunken dex code
-string:calendar_photo_limit:2131755078 reachable from Non shrunken dex code
-string:calendar_pick_month_year:2131755079 reachable from res/layout/dialog_month_year_picker.xml
-string:calendar_prev_month:2131755080 reachable from res/layout/activity_main.xml
-string:calendar_remark_hint:2131755081 reachable from Non shrunken dex code
-string:calendar_remark_title:2131755082 reachable from Non shrunken dex code
-string:calendar_rename_event_title:2131755083 reachable from Non shrunken dex code
-string:calendar_save:2131755084 reachable from Non shrunken dex code
-string:calendar_today:2131755085 reachable from res/layout/activity_main.xml
-string:calendar_year_label:2131755086 reachable from Non shrunken dex code
-string:character_counter_content_description:2131755094 reachable from Non shrunken dex code
-string:character_counter_overflowed_content_description:2131755095 reachable from Non shrunken dex code
-string:character_counter_pattern:2131755096 reachable from Non shrunken dex code
-string:clear_text_end_icon_content_description:2131755097 reachable from Non shrunken dex code
-string:error_a11y_label:2131755098 reachable from style:Base_Widget_Material3_CompoundButton_CheckBox:2131820804
-string:error_icon_content_description:2131755099 reachable from Non shrunken dex code
-string:event_action_add:2131755100 reachable from res/layout/item_event_action.xml
-string:event_action_add_desc:2131755101 reachable from res/layout/item_event_action.xml
-string:event_action_delete:2131755102 reachable from res/layout/item_event_action.xml
-string:event_action_highlight:2131755103 reachable from res/layout/item_event_action.xml
-string:event_action_rename:2131755104 reachable from res/layout/item_event_action.xml
-string:event_confirm_delete:2131755105 reachable from res/layout/item_event.xml
-string:event_swipe_add_photo:2131755106 reachable from res/layout/item_event.xml
-string:event_swipe_remark:2131755107 reachable from res/layout/item_event.xml
-string:exposed_dropdown_menu_content_description:2131755108 reachable from Non shrunken dex code
-string:item_view_role_description:2131755113 reachable from Non shrunken dex code
-string:m3_exceed_max_badge_text_suffix:2131755114 reachable from Non shrunken dex code
-string:m3_ref_typeface_brand_regular:2131755116 reachable from style:TextAppearance_M3_Sys_Typescale_TitleLarge:2131821024
-string:m3_ref_typeface_plain_medium:2131755117 reachable from style:TextAppearance_M3_Sys_Typescale_TitleMedium:2131821025
-string:m3_ref_typeface_plain_regular:2131755118 reachable from style:TextAppearance_M3_Sys_Typescale_BodyLarge:2131821012
-string:m3_sys_motion_easing_emphasized:2131755119 reachable from style:Base_V14_Theme_Material3_Light:2131820686
-string:m3_sys_motion_easing_emphasized_path_data:2131755122 reachable from res/interpolator-v21/m3_sys_motion_easing_emphasized.xml
-string:m3_sys_motion_easing_legacy_accelerate:2131755124 reachable from style:Base_V14_Theme_Material3_Light:2131820686
-string:m3_sys_motion_easing_legacy_decelerate:2131755125 reachable from style:Base_V14_Theme_Material3_Light:2131820686
-string:m3_sys_motion_easing_linear:2131755126 reachable from style:Base_V14_Theme_Material3_Light:2131820686
-string:m3_sys_motion_easing_standard:2131755127 reachable from style:Base_V14_Theme_Material3_Light:2131820686
-string:material_clock_display_divider:2131755130 reachable from style:Widget_MaterialComponents_TimePicker_Display_Divider:2131821649
-string:material_clock_toggle_content_description:2131755131 reachable from res/layout/material_clock_period_toggle.xml
-string:material_hour_24h_suffix:2131755132 reachable from Non shrunken dex code
-string:material_hour_selection:2131755133 reachable from Non shrunken dex code
-string:material_hour_suffix:2131755134 reachable from Non shrunken dex code
-string:material_minute_selection:2131755135 reachable from Non shrunken dex code
-string:material_minute_suffix:2131755136 reachable from Non shrunken dex code
-string:material_motion_easing_accelerated:2131755137 reachable from style:Base_V14_Theme_MaterialComponents_Light_Bridge:2131820695
-string:material_motion_easing_decelerated:2131755138 reachable from style:Base_V14_Theme_MaterialComponents_Light_Bridge:2131820695
-string:material_motion_easing_emphasized:2131755139 reachable from style:Base_V14_Theme_MaterialComponents_Light_Bridge:2131820695
-string:material_motion_easing_linear:2131755140 reachable from style:Base_V14_Theme_MaterialComponents_Light_Bridge:2131820695
-string:material_motion_easing_standard:2131755141 reachable from style:Base_V14_Theme_MaterialComponents_Light_Bridge:2131820695
-string:material_slider_range_end:2131755142 reachable from Non shrunken dex code
-string:material_slider_range_start:2131755143 reachable from Non shrunken dex code
-string:material_slider_value:2131755144 reachable from Non shrunken dex code
-string:material_timepicker_am:2131755145 reachable from res/layout-land/material_clock_period_toggle_land.xml
-string:material_timepicker_clock_mode_description:2131755146 reachable from Non shrunken dex code
-string:material_timepicker_hour:2131755147 reachable from Non shrunken dex code
-string:material_timepicker_minute:2131755148 reachable from Non shrunken dex code
-string:material_timepicker_pm:2131755149 reachable from res/layout-land/material_clock_period_toggle_land.xml
-string:material_timepicker_select_time:2131755150 reachable from res/layout/material_timepicker_dialog.xml
-string:material_timepicker_text_input_mode_description:2131755151 reachable from Non shrunken dex code
-string:menu_backup_title:2131755152 reachable from res/layout/activity_main.xml
-string:menu_close:2131755153 reachable from res/layout/activity_main.xml
-string:menu_export:2131755154 reachable from res/layout/activity_main.xml
-string:menu_import:2131755155 reachable from res/layout/activity_main.xml
-string:menu_open:2131755156 reachable from res/layout/activity_main.xml
-string:mtrl_badge_numberless_content_description:2131755157 reachable from Non shrunken dex code
-string:mtrl_checkbox_button_icon_path_checked:2131755158 reachable from res/drawable/mtrl_ic_check_mark.xml
-string:mtrl_checkbox_button_icon_path_group_name:2131755159 reachable from res/drawable/mtrl_ic_check_mark.xml
-string:mtrl_checkbox_button_icon_path_indeterminate:2131755160 reachable from res/drawable/mtrl_ic_indeterminate.xml
-string:mtrl_checkbox_button_icon_path_name:2131755161 reachable from res/drawable/mtrl_ic_check_mark.xml
-string:mtrl_checkbox_button_path_checked:2131755162 reachable from res/drawable/mtrl_ic_checkbox_checked.xml
-string:mtrl_checkbox_button_path_group_name:2131755163 reachable from res/drawable/mtrl_ic_checkbox_checked.xml
-string:mtrl_checkbox_button_path_name:2131755164 reachable from res/drawable/mtrl_ic_checkbox_checked.xml
-string:mtrl_checkbox_button_path_unchecked:2131755165 reachable from res/drawable/mtrl_ic_checkbox_checked.xml
-string:mtrl_checkbox_state_description_checked:2131755166 reachable from Non shrunken dex code
-string:mtrl_checkbox_state_description_indeterminate:2131755167 reachable from Non shrunken dex code
-string:mtrl_checkbox_state_description_unchecked:2131755168 reachable from Non shrunken dex code
-string:mtrl_chip_close_icon_content_description:2131755169 reachable from Non shrunken dex code
-string:mtrl_exceed_max_badge_number_content_description:2131755170 reachable from Non shrunken dex code
-string:mtrl_exceed_max_badge_number_suffix:2131755171 reachable from Non shrunken dex code
-string:mtrl_picker_a11y_next_month:2131755172 reachable from res/layout/mtrl_calendar_month_navigation.xml
-string:mtrl_picker_a11y_prev_month:2131755173 reachable from res/layout/mtrl_calendar_month_navigation.xml
-string:mtrl_picker_announce_current_range_selection:2131755174 reachable from Non shrunken dex code
-string:mtrl_picker_announce_current_selection:2131755175 reachable from Non shrunken dex code
-string:mtrl_picker_announce_current_selection_none:2131755176 reachable from Non shrunken dex code
-string:mtrl_picker_cancel:2131755177 reachable from res/layout/mtrl_picker_header_fullscreen.xml
-string:mtrl_picker_confirm:2131755178 reachable from res/layout/mtrl_picker_actions.xml
-string:mtrl_picker_date_header_selected:2131755179 reachable from Non shrunken dex code
-string:mtrl_picker_date_header_title:2131755180 reachable from Non shrunken dex code
-string:mtrl_picker_date_header_unselected:2131755181 reachable from Non shrunken dex code
-string:mtrl_picker_day_of_week_column_header:2131755182 reachable from Non shrunken dex code
-string:mtrl_picker_end_date_description:2131755183 reachable from Non shrunken dex code
-string:mtrl_picker_invalid_format:2131755184 reachable from Non shrunken dex code
-string:mtrl_picker_invalid_format_example:2131755185 reachable from Non shrunken dex code
-string:mtrl_picker_invalid_format_use:2131755186 reachable from Non shrunken dex code
-string:mtrl_picker_invalid_range:2131755187 reachable from Non shrunken dex code
-string:mtrl_picker_navigate_to_current_year_description:2131755188 reachable from Non shrunken dex code
-string:mtrl_picker_navigate_to_year_description:2131755189 reachable from Non shrunken dex code
-string:mtrl_picker_out_of_range:2131755190 reachable from Non shrunken dex code
-string:mtrl_picker_range_header_only_end_selected:2131755191 reachable from Non shrunken dex code
-string:mtrl_picker_range_header_only_start_selected:2131755192 reachable from Non shrunken dex code
-string:mtrl_picker_range_header_selected:2131755193 reachable from Non shrunken dex code
-string:mtrl_picker_range_header_title:2131755194 reachable from Non shrunken dex code
-string:mtrl_picker_range_header_unselected:2131755195 reachable from Non shrunken dex code
-string:mtrl_picker_save:2131755196 reachable from res/layout/mtrl_picker_header_fullscreen.xml
-string:mtrl_picker_start_date_description:2131755197 reachable from Non shrunken dex code
-string:mtrl_picker_text_input_date_hint:2131755198 reachable from res/layout/mtrl_picker_text_input_date.xml
-string:mtrl_picker_text_input_date_range_end_hint:2131755199 reachable from res/layout/mtrl_picker_text_input_date_range.xml
-string:mtrl_picker_text_input_date_range_start_hint:2131755200 reachable from res/layout/mtrl_picker_text_input_date_range.xml
-string:mtrl_picker_text_input_day_abbr:2131755201 reachable from Non shrunken dex code
-string:mtrl_picker_text_input_month_abbr:2131755202 reachable from Non shrunken dex code
-string:mtrl_picker_text_input_year_abbr:2131755203 reachable from Non shrunken dex code
-string:mtrl_picker_today_description:2131755204 reachable from Non shrunken dex code
-string:mtrl_picker_toggle_to_calendar_input_mode:2131755205 reachable from Non shrunken dex code
-string:mtrl_picker_toggle_to_day_selection:2131755206 reachable from Non shrunken dex code
-string:mtrl_picker_toggle_to_text_input_mode:2131755207 reachable from Non shrunken dex code
-string:mtrl_picker_toggle_to_year_selection:2131755208 reachable from Non shrunken dex code
-string:mtrl_switch_thumb_group_name:2131755209 reachable from res/drawable/mtrl_switch_thumb_pressed.xml
-string:mtrl_switch_thumb_path_checked:2131755210 reachable from res/drawable/mtrl_switch_thumb_checked.xml
-string:mtrl_switch_thumb_path_morphing:2131755211 reachable from res/drawable/$mtrl_switch_thumb_checked_unchecked__0.xml
-string:mtrl_switch_thumb_path_name:2131755212 reachable from res/drawable/mtrl_switch_thumb_pressed.xml
-string:mtrl_switch_thumb_path_pressed:2131755213 reachable from res/drawable/mtrl_switch_thumb_pressed.xml
-string:mtrl_switch_thumb_path_unchecked:2131755214 reachable from res/drawable/mtrl_switch_thumb_unchecked.xml
-string:mtrl_switch_track_decoration_path:2131755215 reachable from res/drawable/mtrl_switch_track_decoration.xml
-string:mtrl_switch_track_path:2131755216 reachable from res/drawable/mtrl_switch_track.xml
-string:mtrl_timepicker_cancel:2131755217 reachable from res/layout/material_timepicker_dialog.xml
-string:mtrl_timepicker_confirm:2131755218 reachable from res/layout/material_timepicker_dialog.xml
-string:password_toggle_content_description:2131755219 reachable from style:Widget_Design_TextInputLayout:2131821370
-string:path_password_eye:2131755220 reachable from res/drawable/design_ic_visibility.xml
-string:path_password_eye_mask_strike_through:2131755221 reachable from res/drawable/$avd_hide_password__1.xml
-string:path_password_eye_mask_visible:2131755222 reachable from res/drawable/$avd_hide_password__0.xml
-string:path_password_strike_through:2131755223 reachable from res/drawable/$avd_hide_password__0.xml
-string:photo_save_failed:2131755224 reachable from Non shrunken dex code
-string:photo_save_success:2131755225 reachable from Non shrunken dex code
-string:photo_viewer_save:2131755226 reachable from Non shrunken dex code
-string:searchview_clear_text_content_description:2131755229 reachable from res/layout/mtrl_search_view.xml
-string:searchview_navigation_content_description:2131755230 reachable from res/layout/mtrl_search_view.xml
-string:side_sheet_accessibility_pane_title:2131755231 reachable from Non shrunken dex code
-string:side_sheet_behavior:2131755232 reachable from res/layout/m3_side_sheet_dialog.xml
-string:widget_add_event:2131755234 reachable from res/layout/widget_events.xml
-string:widget_added_today:2131755235 reachable from Non shrunken dex code
-string:widget_description:2131755236 reachable from res/xml/events_widget_info.xml
-string:widget_empty:2131755237 reachable from res/layout/widget_events.xml
-string:widget_name:2131755238 reachable from AndroidManifest.xml
+string:calendar_confirm:2131755066 reachable from Non shrunken dex code
+string:calendar_delete:2131755067 reachable from Non shrunken dex code
+string:calendar_delete_event_message:2131755068 reachable from Non shrunken dex code
+string:calendar_event_already_added:2131755069 reachable from Non shrunken dex code
+string:calendar_event_hint:2131755070 reachable from Non shrunken dex code
+string:calendar_event_name_duplicate:2131755071 reachable from Non shrunken dex code
+string:calendar_event_name_empty:2131755072 reachable from Non shrunken dex code
+string:calendar_events_title:2131755073 reachable from Non shrunken dex code
+string:calendar_month_label:2131755074 reachable from Non shrunken dex code
+string:calendar_month_title:2131755075 reachable from Non shrunken dex code
+string:calendar_next_month:2131755076 reachable from res/layout/activity_main.xml
+string:calendar_no_events:2131755077 reachable from res/layout/activity_main.xml
+string:calendar_photo_delete_confirm:2131755078 reachable from Non shrunken dex code
+string:calendar_photo_limit:2131755079 reachable from Non shrunken dex code
+string:calendar_pick_month_year:2131755080 reachable from res/layout/dialog_month_year_picker.xml
+string:calendar_prev_month:2131755081 reachable from res/layout/activity_main.xml
+string:calendar_remark_hint:2131755082 reachable from Non shrunken dex code
+string:calendar_remark_title:2131755083 reachable from Non shrunken dex code
+string:calendar_rename_event_title:2131755084 reachable from Non shrunken dex code
+string:calendar_save:2131755085 reachable from Non shrunken dex code
+string:calendar_today:2131755086 reachable from res/layout/activity_main.xml
+string:calendar_year_label:2131755087 reachable from Non shrunken dex code
+string:character_counter_content_description:2131755095 reachable from Non shrunken dex code
+string:character_counter_overflowed_content_description:2131755096 reachable from Non shrunken dex code
+string:character_counter_pattern:2131755097 reachable from Non shrunken dex code
+string:clear_text_end_icon_content_description:2131755098 reachable from Non shrunken dex code
+string:error_a11y_label:2131755099 reachable from style:Base_Widget_Material3_CompoundButton_CheckBox:2131820804
+string:error_icon_content_description:2131755100 reachable from Non shrunken dex code
+string:event_action_add:2131755101 reachable from res/layout/item_event_action.xml
+string:event_action_add_desc:2131755102 reachable from res/layout/item_event_action.xml
+string:event_action_delete:2131755103 reachable from res/layout/item_event_action.xml
+string:event_action_highlight:2131755104 reachable from res/layout/item_event_action.xml
+string:event_action_rename:2131755105 reachable from res/layout/item_event_action.xml
+string:event_confirm_delete:2131755106 reachable from res/layout/item_event.xml
+string:event_swipe_add_photo:2131755107 reachable from res/layout/item_event.xml
+string:event_swipe_remark:2131755108 reachable from res/layout/item_event.xml
+string:exposed_dropdown_menu_content_description:2131755109 reachable from Non shrunken dex code
+string:item_view_role_description:2131755114 reachable from Non shrunken dex code
+string:m3_exceed_max_badge_text_suffix:2131755115 reachable from Non shrunken dex code
+string:m3_ref_typeface_brand_regular:2131755117 reachable from style:TextAppearance_M3_Sys_Typescale_TitleLarge:2131821024
+string:m3_ref_typeface_plain_medium:2131755118 reachable from style:TextAppearance_M3_Sys_Typescale_TitleMedium:2131821025
+string:m3_ref_typeface_plain_regular:2131755119 reachable from style:TextAppearance_M3_Sys_Typescale_BodyLarge:2131821012
+string:m3_sys_motion_easing_emphasized:2131755120 reachable from style:Base_V14_Theme_Material3_Light:2131820686
+string:m3_sys_motion_easing_emphasized_path_data:2131755123 reachable from res/interpolator-v21/m3_sys_motion_easing_emphasized.xml
+string:m3_sys_motion_easing_legacy_accelerate:2131755125 reachable from style:Base_V14_Theme_Material3_Light:2131820686
+string:m3_sys_motion_easing_legacy_decelerate:2131755126 reachable from style:Base_V14_Theme_Material3_Light:2131820686
+string:m3_sys_motion_easing_linear:2131755127 reachable from style:Base_V14_Theme_Material3_Light:2131820686
+string:m3_sys_motion_easing_standard:2131755128 reachable from style:Base_V14_Theme_Material3_Light:2131820686
+string:material_clock_display_divider:2131755131 reachable from style:Widget_MaterialComponents_TimePicker_Display_Divider:2131821649
+string:material_clock_toggle_content_description:2131755132 reachable from res/layout/material_clock_period_toggle.xml
+string:material_hour_24h_suffix:2131755133 reachable from Non shrunken dex code
+string:material_hour_selection:2131755134 reachable from Non shrunken dex code
+string:material_hour_suffix:2131755135 reachable from Non shrunken dex code
+string:material_minute_selection:2131755136 reachable from Non shrunken dex code
+string:material_minute_suffix:2131755137 reachable from Non shrunken dex code
+string:material_motion_easing_accelerated:2131755138 reachable from style:Base_V14_Theme_MaterialComponents_Light_Bridge:2131820695
+string:material_motion_easing_decelerated:2131755139 reachable from style:Base_V14_Theme_MaterialComponents_Light_Bridge:2131820695
+string:material_motion_easing_emphasized:2131755140 reachable from style:Base_V14_Theme_MaterialComponents_Light_Bridge:2131820695
+string:material_motion_easing_linear:2131755141 reachable from style:Base_V14_Theme_MaterialComponents_Light_Bridge:2131820695
+string:material_motion_easing_standard:2131755142 reachable from style:Base_V14_Theme_MaterialComponents_Light_Bridge:2131820695
+string:material_slider_range_end:2131755143 reachable from Non shrunken dex code
+string:material_slider_range_start:2131755144 reachable from Non shrunken dex code
+string:material_slider_value:2131755145 reachable from Non shrunken dex code
+string:material_timepicker_am:2131755146 reachable from res/layout-land/material_clock_period_toggle_land.xml
+string:material_timepicker_clock_mode_description:2131755147 reachable from Non shrunken dex code
+string:material_timepicker_hour:2131755148 reachable from Non shrunken dex code
+string:material_timepicker_minute:2131755149 reachable from Non shrunken dex code
+string:material_timepicker_pm:2131755150 reachable from res/layout-land/material_clock_period_toggle_land.xml
+string:material_timepicker_select_time:2131755151 reachable from res/layout/material_timepicker_dialog.xml
+string:material_timepicker_text_input_mode_description:2131755152 reachable from Non shrunken dex code
+string:menu_backup_title:2131755153 reachable from res/layout/activity_main.xml
+string:menu_close:2131755154 reachable from res/layout/activity_main.xml
+string:menu_export:2131755155 reachable from res/layout/activity_main.xml
+string:menu_import:2131755156 reachable from res/layout/activity_main.xml
+string:menu_notification_settings:2131755157 reachable from res/layout/activity_main.xml
+string:menu_notify_expand:2131755158 reachable from res/layout/activity_main.xml
+string:menu_notify_reminder:2131755159 reachable from res/layout/activity_main.xml
+string:menu_notify_time:2131755160 reachable from res/layout/activity_main.xml
+string:menu_notify_time_value:2131755161 reachable from Non shrunken dex code
+string:menu_open:2131755162 reachable from res/layout/activity_main.xml
+string:menu_reminder_time_picker_title:2131755163 reachable from Non shrunken dex code
+string:menu_settings_title:2131755164 reachable from res/layout/activity_main.xml
+string:mtrl_badge_numberless_content_description:2131755165 reachable from Non shrunken dex code
+string:mtrl_checkbox_button_icon_path_checked:2131755166 reachable from res/drawable/mtrl_ic_check_mark.xml
+string:mtrl_checkbox_button_icon_path_group_name:2131755167 reachable from res/drawable/mtrl_ic_check_mark.xml
+string:mtrl_checkbox_button_icon_path_indeterminate:2131755168 reachable from res/drawable/mtrl_ic_indeterminate.xml
+string:mtrl_checkbox_button_icon_path_name:2131755169 reachable from res/drawable/mtrl_ic_check_mark.xml
+string:mtrl_checkbox_button_path_checked:2131755170 reachable from res/drawable/mtrl_ic_checkbox_checked.xml
+string:mtrl_checkbox_button_path_group_name:2131755171 reachable from res/drawable/mtrl_ic_checkbox_checked.xml
+string:mtrl_checkbox_button_path_name:2131755172 reachable from res/drawable/mtrl_ic_checkbox_checked.xml
+string:mtrl_checkbox_button_path_unchecked:2131755173 reachable from res/drawable/mtrl_ic_checkbox_checked.xml
+string:mtrl_checkbox_state_description_checked:2131755174 reachable from Non shrunken dex code
+string:mtrl_checkbox_state_description_indeterminate:2131755175 reachable from Non shrunken dex code
+string:mtrl_checkbox_state_description_unchecked:2131755176 reachable from Non shrunken dex code
+string:mtrl_chip_close_icon_content_description:2131755177 reachable from Non shrunken dex code
+string:mtrl_exceed_max_badge_number_content_description:2131755178 reachable from Non shrunken dex code
+string:mtrl_exceed_max_badge_number_suffix:2131755179 reachable from Non shrunken dex code
+string:mtrl_picker_a11y_next_month:2131755180 reachable from res/layout/mtrl_calendar_month_navigation.xml
+string:mtrl_picker_a11y_prev_month:2131755181 reachable from res/layout/mtrl_calendar_month_navigation.xml
+string:mtrl_picker_announce_current_range_selection:2131755182 reachable from Non shrunken dex code
+string:mtrl_picker_announce_current_selection:2131755183 reachable from Non shrunken dex code
+string:mtrl_picker_announce_current_selection_none:2131755184 reachable from Non shrunken dex code
+string:mtrl_picker_cancel:2131755185 reachable from res/layout/mtrl_picker_actions.xml
+string:mtrl_picker_confirm:2131755186 reachable from res/layout/mtrl_picker_actions.xml
+string:mtrl_picker_date_header_selected:2131755187 reachable from Non shrunken dex code
+string:mtrl_picker_date_header_title:2131755188 reachable from Non shrunken dex code
+string:mtrl_picker_date_header_unselected:2131755189 reachable from Non shrunken dex code
+string:mtrl_picker_day_of_week_column_header:2131755190 reachable from Non shrunken dex code
+string:mtrl_picker_end_date_description:2131755191 reachable from Non shrunken dex code
+string:mtrl_picker_invalid_format:2131755192 reachable from Non shrunken dex code
+string:mtrl_picker_invalid_format_example:2131755193 reachable from Non shrunken dex code
+string:mtrl_picker_invalid_format_use:2131755194 reachable from Non shrunken dex code
+string:mtrl_picker_invalid_range:2131755195 reachable from Non shrunken dex code
+string:mtrl_picker_navigate_to_current_year_description:2131755196 reachable from Non shrunken dex code
+string:mtrl_picker_navigate_to_year_description:2131755197 reachable from Non shrunken dex code
+string:mtrl_picker_out_of_range:2131755198 reachable from Non shrunken dex code
+string:mtrl_picker_range_header_only_end_selected:2131755199 reachable from Non shrunken dex code
+string:mtrl_picker_range_header_only_start_selected:2131755200 reachable from Non shrunken dex code
+string:mtrl_picker_range_header_selected:2131755201 reachable from Non shrunken dex code
+string:mtrl_picker_range_header_title:2131755202 reachable from Non shrunken dex code
+string:mtrl_picker_range_header_unselected:2131755203 reachable from Non shrunken dex code
+string:mtrl_picker_save:2131755204 reachable from res/layout/mtrl_picker_header_fullscreen.xml
+string:mtrl_picker_start_date_description:2131755205 reachable from Non shrunken dex code
+string:mtrl_picker_text_input_date_hint:2131755206 reachable from res/layout/mtrl_picker_text_input_date.xml
+string:mtrl_picker_text_input_date_range_end_hint:2131755207 reachable from res/layout/mtrl_picker_text_input_date_range.xml
+string:mtrl_picker_text_input_date_range_start_hint:2131755208 reachable from res/layout/mtrl_picker_text_input_date_range.xml
+string:mtrl_picker_text_input_day_abbr:2131755209 reachable from Non shrunken dex code
+string:mtrl_picker_text_input_month_abbr:2131755210 reachable from Non shrunken dex code
+string:mtrl_picker_text_input_year_abbr:2131755211 reachable from Non shrunken dex code
+string:mtrl_picker_today_description:2131755212 reachable from Non shrunken dex code
+string:mtrl_picker_toggle_to_calendar_input_mode:2131755213 reachable from Non shrunken dex code
+string:mtrl_picker_toggle_to_day_selection:2131755214 reachable from Non shrunken dex code
+string:mtrl_picker_toggle_to_text_input_mode:2131755215 reachable from Non shrunken dex code
+string:mtrl_picker_toggle_to_year_selection:2131755216 reachable from Non shrunken dex code
+string:mtrl_switch_thumb_group_name:2131755217 reachable from res/drawable/mtrl_switch_thumb_pressed.xml
+string:mtrl_switch_thumb_path_checked:2131755218 reachable from res/drawable/mtrl_switch_thumb_checked.xml
+string:mtrl_switch_thumb_path_morphing:2131755219 reachable from res/drawable/$mtrl_switch_thumb_checked_unchecked__0.xml
+string:mtrl_switch_thumb_path_name:2131755220 reachable from res/drawable/mtrl_switch_thumb_pressed.xml
+string:mtrl_switch_thumb_path_pressed:2131755221 reachable from res/drawable/mtrl_switch_thumb_pressed.xml
+string:mtrl_switch_thumb_path_unchecked:2131755222 reachable from res/drawable/mtrl_switch_thumb_unchecked.xml
+string:mtrl_switch_track_decoration_path:2131755223 reachable from res/drawable/mtrl_switch_track_decoration.xml
+string:mtrl_switch_track_path:2131755224 reachable from res/drawable/mtrl_switch_track.xml
+string:mtrl_timepicker_cancel:2131755225 reachable from res/layout/material_timepicker_dialog.xml
+string:mtrl_timepicker_confirm:2131755226 reachable from res/layout/material_timepicker_dialog.xml
+string:password_toggle_content_description:2131755227 reachable from style:Widget_Design_TextInputLayout:2131821370
+string:path_password_eye:2131755228 reachable from res/drawable/design_ic_visibility.xml
+string:path_password_eye_mask_strike_through:2131755229 reachable from res/drawable/$avd_hide_password__1.xml
+string:path_password_eye_mask_visible:2131755230 reachable from res/drawable/$avd_hide_password__0.xml
+string:path_password_strike_through:2131755231 reachable from res/drawable/$avd_hide_password__0.xml
+string:photo_save_failed:2131755232 reachable from Non shrunken dex code
+string:photo_save_success:2131755233 reachable from Non shrunken dex code
+string:photo_viewer_save:2131755234 reachable from Non shrunken dex code
+string:reminder_channel_description:2131755235 reachable from Non shrunken dex code
+string:reminder_channel_name:2131755236 reachable from Non shrunken dex code
+string:reminder_exact_alarm_go:2131755237 reachable from Non shrunken dex code
+string:reminder_exact_alarm_later:2131755238 reachable from Non shrunken dex code
+string:reminder_exact_alarm_message:2131755239 reachable from Non shrunken dex code
+string:reminder_notification_text:2131755240 reachable from Non shrunken dex code
+string:reminder_permission_denied:2131755241 reachable from Non shrunken dex code
+string:searchview_clear_text_content_description:2131755244 reachable from res/layout/mtrl_search_view.xml
+string:searchview_navigation_content_description:2131755245 reachable from res/layout/mtrl_search_view.xml
+string:side_sheet_accessibility_pane_title:2131755246 reachable from Non shrunken dex code
+string:side_sheet_behavior:2131755247 reachable from res/layout/m3_side_sheet_dialog.xml
+string:widget_add_event:2131755249 reachable from res/layout/widget_events.xml
+string:widget_added_today:2131755250 reachable from Non shrunken dex code
+string:widget_description:2131755251 reachable from res/xml/events_widget_info.xml
+string:widget_empty:2131755252 reachable from res/layout/widget_events.xml
+string:widget_name:2131755253 reachable from AndroidManifest.xml
 style:AlertDialog_AppCompat:2131820544 reachable from style:MaterialAlertDialog_MaterialComponents:2131820845
 style:AlertDialog_AppCompat_Light:2131820545 reachable from style:Base_V7_Theme_AppCompat_Light:2131820733
 style:Animation_AppCompat_Dialog:2131820546 reachable from style:Base_V7_ThemeOverlay_AppCompat_Dialog:2131820735
@@ -4528,23 +4557,23 @@ drawable:ic_call_answer_video_low:2131230872 is not reachable.
 drawable:ic_call_decline:2131230873 is not reachable.
 drawable:ic_call_decline_low:2131230874 is not reachable.
 drawable:ic_m3_chip_check:2131230883 is not reachable.
-drawable:m3_tabs_transparent_background:2131230903 is not reachable.
-drawable:material_ic_menu_arrow_up_black_24dp:2131230913 is not reachable.
-drawable:mtrl_bottomsheet_drag_handle:2131230914 is not reachable.
-drawable:notification_action_background:2131230952 is not reachable.
-drawable:notification_bg:2131230953 is not reachable.
-drawable:notification_bg_low:2131230954 is not reachable.
-drawable:notification_bg_low_normal:2131230955 is not reachable.
-drawable:notification_bg_low_pressed:2131230956 is not reachable.
-drawable:notification_bg_normal:2131230957 is not reachable.
-drawable:notification_bg_normal_pressed:2131230958 is not reachable.
-drawable:notification_icon_background:2131230959 is not reachable.
-drawable:notification_oversize_large_icon_bg:2131230960 is not reachable.
-drawable:notification_template_icon_bg:2131230961 is not reachable.
-drawable:notification_template_icon_low_bg:2131230962 is not reachable.
-drawable:notification_tile_bg:2131230963 is not reachable.
-drawable:notify_panel_notification_icon_bg:2131230964 is not reachable.
-drawable:test_level_drawable:2131230965 is not reachable.
+drawable:m3_tabs_transparent_background:2131230905 is not reachable.
+drawable:material_ic_menu_arrow_up_black_24dp:2131230915 is not reachable.
+drawable:mtrl_bottomsheet_drag_handle:2131230916 is not reachable.
+drawable:notification_action_background:2131230954 is not reachable.
+drawable:notification_bg:2131230955 is not reachable.
+drawable:notification_bg_low:2131230956 is not reachable.
+drawable:notification_bg_low_normal:2131230957 is not reachable.
+drawable:notification_bg_low_pressed:2131230958 is not reachable.
+drawable:notification_bg_normal:2131230959 is not reachable.
+drawable:notification_bg_normal_pressed:2131230960 is not reachable.
+drawable:notification_icon_background:2131230961 is not reachable.
+drawable:notification_oversize_large_icon_bg:2131230962 is not reachable.
+drawable:notification_template_icon_bg:2131230963 is not reachable.
+drawable:notification_template_icon_low_bg:2131230964 is not reachable.
+drawable:notification_tile_bg:2131230965 is not reachable.
+drawable:notify_panel_notification_icon_bg:2131230966 is not reachable.
+drawable:test_level_drawable:2131230967 is not reachable.
 integer:cancel_button_image_alpha:2131361796 is not reachable.
 integer:m3_card_anim_delay_ms:2131361804 is not reachable.
 integer:m3_card_anim_duration_ms:2131361805 is not reachable.
@@ -4562,14 +4591,14 @@ layout:abc_action_bar_up_container:2131492865 is not reachable.
 layout:abc_activity_chooser_view:2131492870 is not reachable.
 layout:abc_activity_chooser_view_list_item:2131492871 is not reachable.
 layout:custom_dialog:2131492893 is not reachable.
-layout:ime_base_split_test_activity:2131492910 is not reachable.
-layout:ime_secondary_split_test_activity:2131492911 is not reachable.
-layout:notification_action:2131492967 is not reachable.
-layout:notification_action_tombstone:2131492968 is not reachable.
-layout:notification_template_custom_big:2131492969 is not reachable.
-layout:notification_template_icon_group:2131492970 is not reachable.
-layout:notification_template_part_chronometer:2131492971 is not reachable.
-layout:notification_template_part_time:2131492972 is not reachable.
+layout:ime_base_split_test_activity:2131492911 is not reachable.
+layout:ime_secondary_split_test_activity:2131492912 is not reachable.
+layout:notification_action:2131492968 is not reachable.
+layout:notification_action_tombstone:2131492969 is not reachable.
+layout:notification_template_custom_big:2131492970 is not reachable.
+layout:notification_template_icon_group:2131492971 is not reachable.
+layout:notification_template_part_chronometer:2131492972 is not reachable.
+layout:notification_template_part_time:2131492973 is not reachable.
 string:abc_action_bar_home_description:2131755008 is not reachable.
 string:abc_action_menu_overflow_description:2131755010 is not reachable.
 string:abc_activity_chooser_view_see_all:2131755012 is not reachable.
@@ -4578,26 +4607,26 @@ string:abc_searchview_description_query:2131755028 is not reachable.
 string:abc_shareactionprovider_share_with:2131755032 is not reachable.
 string:abc_shareactionprovider_share_with_application:2131755033 is not reachable.
 string:appbar_scrolling_view_behavior:2131755037 is not reachable.
-string:call_notification_answer_action:2131755087 is not reachable.
-string:call_notification_answer_video_action:2131755088 is not reachable.
-string:call_notification_decline_action:2131755089 is not reachable.
-string:call_notification_hang_up_action:2131755090 is not reachable.
-string:call_notification_incoming_text:2131755091 is not reachable.
-string:call_notification_ongoing_text:2131755092 is not reachable.
-string:call_notification_screening_text:2131755093 is not reachable.
-string:fab_transformation_scrim_behavior:2131755109 is not reachable.
-string:fab_transformation_sheet_behavior:2131755110 is not reachable.
-string:hide_bottom_view_on_scroll_behavior:2131755111 is not reachable.
-string:icon_content_description:2131755112 is not reachable.
-string:m3_ref_typeface_brand_medium:2131755115 is not reachable.
-string:m3_sys_motion_easing_emphasized_accelerate:2131755120 is not reachable.
-string:m3_sys_motion_easing_emphasized_decelerate:2131755121 is not reachable.
-string:m3_sys_motion_easing_legacy:2131755123 is not reachable.
-string:m3_sys_motion_easing_standard_accelerate:2131755128 is not reachable.
-string:m3_sys_motion_easing_standard_decelerate:2131755129 is not reachable.
-string:search_menu_title:2131755227 is not reachable.
-string:searchbar_scrolling_view_behavior:2131755228 is not reachable.
-string:status_bar_notification_info_overflow:2131755233 is not reachable.
+string:call_notification_answer_action:2131755088 is not reachable.
+string:call_notification_answer_video_action:2131755089 is not reachable.
+string:call_notification_decline_action:2131755090 is not reachable.
+string:call_notification_hang_up_action:2131755091 is not reachable.
+string:call_notification_incoming_text:2131755092 is not reachable.
+string:call_notification_ongoing_text:2131755093 is not reachable.
+string:call_notification_screening_text:2131755094 is not reachable.
+string:fab_transformation_scrim_behavior:2131755110 is not reachable.
+string:fab_transformation_sheet_behavior:2131755111 is not reachable.
+string:hide_bottom_view_on_scroll_behavior:2131755112 is not reachable.
+string:icon_content_description:2131755113 is not reachable.
+string:m3_ref_typeface_brand_medium:2131755116 is not reachable.
+string:m3_sys_motion_easing_emphasized_accelerate:2131755121 is not reachable.
+string:m3_sys_motion_easing_emphasized_decelerate:2131755122 is not reachable.
+string:m3_sys_motion_easing_legacy:2131755124 is not reachable.
+string:m3_sys_motion_easing_standard_accelerate:2131755129 is not reachable.
+string:m3_sys_motion_easing_standard_decelerate:2131755130 is not reachable.
+string:search_menu_title:2131755242 is not reachable.
+string:searchbar_scrolling_view_behavior:2131755243 is not reachable.
+string:status_bar_notification_info_overflow:2131755248 is not reachable.
 style:Base_TextAppearance_AppCompat_Inverse:2131820576 is not reachable.
 style:Base_TextAppearance_AppCompat_Large:2131820577 is not reachable.
 style:Base_TextAppearance_AppCompat_Large_Inverse:2131820578 is not reachable.

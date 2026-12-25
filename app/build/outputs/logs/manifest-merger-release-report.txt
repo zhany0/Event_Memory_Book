@@ -1,20 +1,20 @@
 -- Merging decision tree log ---
 provider#androidx.core.content.FileProvider
-INJECTED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:69:9-77:20
+INJECTED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:87:9-95:20
 	android:grantUriPermissions
-		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:73:13-47
+		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:91:13-47
 	android:authorities
 		INJECTED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml
-		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:71:13-64
+		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:89:13-64
 	android:exported
-		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:72:13-37
+		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:90:13-37
 	android:name
-		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:70:13-62
+		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:88:13-62
 manifest
-ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:2:1-80:12
-INJECTED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:2:1-80:12
-INJECTED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:2:1-80:12
-INJECTED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:2:1-80:12
+ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:2:1-98:12
+INJECTED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:2:1-98:12
+INJECTED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:2:1-98:12
+INJECTED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:2:1-98:12
 MERGED from [com.google.android.material:material:1.10.0] C:\Users\23005\.gradle\caches\9.6.0\transforms\fb2d8e00983e41d82745b6621077bc21\transformed\material-1.10.0\AndroidManifest.xml:17:1-24:12
 MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\23005\.gradle\caches\9.6.0\transforms\8069a2ce003cc9db84592717a600f006\transformed\constraintlayout-2.1.4\AndroidManifest.xml:2:1-11:12
 MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\23005\.gradle\caches\9.6.0\transforms\7855e13c2c02380cfc2f5a1bca7a74d6\transformed\appcompat-resources-1.6.1\AndroidManifest.xml:17:1-22:12
@@ -80,9 +80,21 @@ ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:6:5-8:38
 		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:8:9-35
 	android:name
 		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:7:9-65
+uses-permission#android.permission.POST_NOTIFICATIONS
+ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:11:5-77
+	android:name
+		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:11:22-74
+uses-permission#android.permission.SCHEDULE_EXACT_ALARM
+ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:13:5-79
+	android:name
+		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:13:22-76
+uses-permission#android.permission.RECEIVE_BOOT_COMPLETED
+ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:15:5-81
+	android:name
+		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:15:22-78
 application
-ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:10:5-78:19
-INJECTED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:10:5-78:19
+ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:17:5-96:19
+INJECTED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:17:5-96:19
 MERGED from [com.google.android.material:material:1.10.0] C:\Users\23005\.gradle\caches\9.6.0\transforms\fb2d8e00983e41d82745b6621077bc21\transformed\material-1.10.0\AndroidManifest.xml:22:5-20
 MERGED from [com.google.android.material:material:1.10.0] C:\Users\23005\.gradle\caches\9.6.0\transforms\fb2d8e00983e41d82745b6621077bc21\transformed\material-1.10.0\AndroidManifest.xml:22:5-20
 MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\23005\.gradle\caches\9.6.0\transforms\8069a2ce003cc9db84592717a600f006\transformed\constraintlayout-2.1.4\AndroidManifest.xml:9:5-20
@@ -104,93 +116,113 @@ MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\23005\.gradle\cach
 	android:appComponentFactory
 		ADDED from [androidx.core:core:1.18.0] C:\Users\23005\.gradle\caches\9.6.0\transforms\c87079b81e28755801b724b869d698fb\transformed\core-1.18.0\AndroidManifest.xml:28:18-86
 	android:supportsRtl
-		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:17:9-35
+		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:24:9-35
 	android:label
-		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:15:9-41
+		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:22:9-41
 	android:fullBackupContent
-		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:13:9-54
+		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:20:9-54
 	android:roundIcon
-		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:16:9-54
+		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:23:9-54
 	android:icon
-		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:14:9-43
+		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:21:9-43
 	android:allowBackup
-		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:11:9-35
+		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:18:9-35
 	android:theme
-		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:18:9-45
+		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:25:9-45
 	android:dataExtractionRules
-		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:12:9-65
+		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:19:9-65
 activity#com.example.jishibu.MainActivity
-ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:19:9-46:20
+ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:26:9-53:20
 	android:windowSoftInputMode
-		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:22:13-55
+		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:29:13-55
 	android:exported
-		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:21:13-36
+		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:28:13-36
 	android:name
-		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:20:13-41
+		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:27:13-41
 intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
-ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:23:13-27:29
+ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:30:13-34:29
 action#android.intent.action.MAIN
-ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:24:17-69
-	android:name
-		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:24:25-66
-category#android.intent.category.LAUNCHER
-ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:26:17-77
-	android:name
-		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:26:27-74
-intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.DEFAULT+data:mimeType:application/octet-stream+data:mimeType:application/zip
-ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:30:13-37:29
-action#android.intent.action.VIEW
 ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:31:17-69
 	android:name
 		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:31:25-66
+category#android.intent.category.LAUNCHER
+ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:33:17-77
+	android:name
+		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:33:27-74
+intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.DEFAULT+data:mimeType:application/octet-stream+data:mimeType:application/zip
+ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:37:13-44:29
+action#android.intent.action.VIEW
+ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:38:17-69
+	android:name
+		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:38:25-66
 category#android.intent.category.DEFAULT
-ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:33:17-76
+ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:40:17-76
 	android:name
-		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:33:27-73
+		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:40:27-73
 data
-ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:35:17-60
+ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:42:17-60
 	android:mimeType
-		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:35:23-57
+		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:42:23-57
 intent-filter#action:name:android.intent.action.SEND+category:name:android.intent.category.DEFAULT+data:mimeType:application/octet-stream+data:mimeType:application/zip
-ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:38:13-45:29
+ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:45:13-52:29
 action#android.intent.action.SEND
-ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:39:17-69
+ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:46:17-69
 	android:name
-		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:39:25-66
+		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:46:25-66
 receiver#com.example.jishibu.EventsWidgetProvider
-ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:49:9-60:20
+ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:56:9-67:20
 	android:label
-		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:52:13-48
+		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:59:13-48
 	android:exported
-		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:51:13-36
+		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:58:13-36
 	android:name
-		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:50:13-49
+		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:57:13-49
 intent-filter#action:name:android.appwidget.action.APPWIDGET_UPDATE
-ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:53:13-55:29
+ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:60:13-62:29
 action#android.appwidget.action.APPWIDGET_UPDATE
-ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:54:17-84
+ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:61:17-84
 	android:name
-		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:54:25-81
+		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:61:25-81
 meta-data#android.appwidget.provider
-ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:57:13-59:62
+ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:64:13-66:62
 	android:resource
-		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:59:17-59
+		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:66:17-59
 	android:name
-		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:58:17-58
+		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:65:17-58
 service#com.example.jishibu.EventsWidgetService
-ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:63:9-66:72
+ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:70:9-73:72
 	android:exported
-		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:65:13-37
+		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:72:13-37
 	android:permission
-		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:66:13-69
+		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:73:13-69
 	android:name
-		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:64:13-48
+		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:71:13-48
+receiver#com.example.jishibu.ReminderReceiver
+ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:76:9-84:20
+	android:exported
+		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:78:13-37
+	android:name
+		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:77:13-45
+intent-filter#action:name:android.app.action.SCHEDULE_EXACT_ALARM_PERMISSION_STATE_CHANGED+action:name:android.intent.action.BOOT_COMPLETED+action:name:android.intent.action.MY_PACKAGE_REPLACED
+ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:79:13-83:29
+action#android.intent.action.BOOT_COMPLETED
+ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:80:17-79
+	android:name
+		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:80:25-76
+action#android.intent.action.MY_PACKAGE_REPLACED
+ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:81:17-84
+	android:name
+		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:81:25-81
+action#android.app.action.SCHEDULE_EXACT_ALARM_PERMISSION_STATE_CHANGED
+ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:82:17-107
+	android:name
+		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:82:25-104
 meta-data#android.support.FILE_PROVIDER_PATHS
-ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:74:13-76:54
+ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:92:13-94:54
 	android:resource
-		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:76:17-51
+		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:94:17-51
 	android:name
-		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:75:17-67
+		ADDED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml:93:17-67
 uses-sdk
 INJECTED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
 INJECTED from D:\Android\Project\jishibu\app\src\main\AndroidManifest.xml

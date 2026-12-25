@@ -22,6 +22,9 @@ import android.net.Uri
 import android.os.Build
 import android.os.Bundle
 import android.provider.MediaStore
+import android.provider.Settings
+import android.transition.AutoTransition
+import android.transition.TransitionManager
 import android.view.Gravity
 import android.view.MotionEvent
 import android.view.View
@@ -55,6 +58,7 @@ import com.google.android.material.bottomsheet.BottomSheetDialog
 import com.google.android.material.button.MaterialButton
 import com.google.android.material.color.MaterialColors
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
+import com.google.android.material.materialswitch.MaterialSwitch
 import org.json.JSONArray
 import org.json.JSONException
 import org.json.JSONObject
@@ -119,6 +123,14 @@ class MainActivity : AppCompatActivity() {
     private lateinit var drawerMenu: View
     private lateinit var drawerScrim: View
 
+    // 抽屉中的通知提醒设置：开关、下拉箭头、展开的提醒时间区域
+    private lateinit var switchReminder: MaterialSwitch
+    private lateinit var btnReminderExpand: ImageButton
+    private lateinit var reminderDetail: View
+    private lateinit var tvReminderTime: TextView
+    // 代码同步开关状态时避免触发开关监听
+    private var updatingReminderSwitch = false
+
     // 水平滑动统一使用与记录项左滑相同的手势规则
     private lateinit var swipeGesture: HorizontalSwipeGesture
     // 当前手势作用区域（0 无、1 日历、2 抽屉）
@@ -169,6 +181,19 @@ class MainActivity : AppCompatActivity() {
         ActivityResultContracts.OpenDocument()
     ) { uri ->
         if (uri != null) prepareImport(uri)
+    }
+
+    // 打开通知提醒开关前申请通知权限（Android 13+），拒绝时把开关退回关闭
+    private val notificationPermissionLauncher = registerForActivityResult(
+        ActivityResultContracts.RequestPermission()
+    ) { granted ->
+        if (granted) {
+            ReminderScheduler.setEnabled(this, true)
+            requestExactAlarmPermission()
+        } else {
+            updateReminderSwitch(false)
+            showInfoBar(getString(R.string.reminder_permission_denied))
+        }
     }
 
     // 当前展示的年、月（月从 0 开始，与 Calendar 保持一致）
@@ -228,6 +253,7 @@ class MainActivity : AppCompatActivity() {
             closeDrawer()
             showImportDialog()
         }
+        setupReminderSettings()
         // 系统返回按钮 / 返回手势：依次关闭抽屉、退出照片编辑模式
         onBackPressedDispatcher.addCallback(this, object : OnBackPressedCallback(true) {
             override fun handleOnBackPressed() {
@@ -278,6 +304,8 @@ class MainActivity : AppCompatActivity() {
         super.onResume()
         // 桌面组件的 +1 可能修改了当天的记录，回到应用时同步刷新
         refreshEvents()
+        // 重新安排每日提醒：修正被系统清理的闹钟，并在刚授予精确闹钟权限后升级为闹钟型提醒
+        ReminderScheduler.reschedule(this)
     }
 
     override fun onNewIntent(intent: Intent) {
@@ -1136,6 +1164,153 @@ class MainActivity : AppCompatActivity() {
 
     private fun closeDrawer() {
         setDrawerOpen(false)
+    }
+
+    /** 初始化抽屉中的通知提醒设置：开关、下拉展开与提醒时间 */
+    private fun setupReminderSettings() {
+        switchReminder = findViewById(R.id.switchReminder)
+        btnReminderExpand = findViewById(R.id.btnReminderExpand)
+        reminderDetail = findViewById(R.id.reminderDetail)
+        tvReminderTime = findViewById(R.id.tvReminderTime)
+
+        updateReminderSwitch(ReminderScheduler.isEnabled(this))
+        updateReminderTimeText()
+
+        switchReminder.setOnCheckedChangeListener { _, checked ->
+            if (updatingReminderSwitch) return@setOnCheckedChangeListener
+            if (checked) {
+                enableReminder()
+            } else {
+                ReminderScheduler.setEnabled(this, false)
+            }
+        }
+        // 点击整行或右侧箭头展开 / 收起提醒时间
+        findViewById<View>(R.id.rowReminder).setOnClickListener { toggleReminderDetail() }
+        btnReminderExpand.setOnClickListener { toggleReminderDetail() }
+        findViewById<View>(R.id.btnReminderTime).setOnClickListener {
+            showReminderTimePicker()
+        }
+        findViewById<View>(R.id.btnNotificationSettings).setOnClickListener {
+            openNotificationSettings()
+        }
+    }
+
+    /** 由代码同步开关状态，避免再次触发开关监听 */
+    private fun updateReminderSwitch(enabled: Boolean) {
+        updatingReminderSwitch = true
+        switchReminder.isChecked = enabled
+        updatingReminderSwitch = false
+    }
+
+    /** 打开提醒：Android 13+ 先申请通知权限，已授权则直接开启 */
+    private fun enableReminder() {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU &&
+            ContextCompat.checkSelfPermission(this, Manifest.permission.POST_NOTIFICATIONS) !=
+            PackageManager.PERMISSION_GRANTED
+        ) {
+            notificationPermissionLauncher.launch(Manifest.permission.POST_NOTIFICATIONS)
+        } else {
+            ReminderScheduler.setEnabled(this, true)
+            requestExactAlarmPermission()
+        }
+    }
+
+    /** Android 12+ 未授予精确闹钟权限时，非精确提醒会被系统推迟，引导用户去开启 */
+    private fun requestExactAlarmPermission() {
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.S ||
+            ReminderScheduler.canScheduleExact(this)
+        ) {
+            return
+        }
+        // 无标题弹窗，说明文字使用标题字号
+        val message = TextView(this).apply {
+            text = getString(R.string.reminder_exact_alarm_message)
+            textSize = 18f
+        }
+        val container = FrameLayout(this).apply {
+            setPadding(dp(24), dp(24), dp(24), dp(8))
+        }
+        container.addView(
+            message,
+            FrameLayout.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT,
+                ViewGroup.LayoutParams.WRAP_CONTENT
+            )
+        )
+        MaterialAlertDialogBuilder(this)
+            .setView(container)
+            .setNegativeButton(R.string.reminder_exact_alarm_later, null)
+            .setPositiveButton(R.string.reminder_exact_alarm_go) { _, _ ->
+                openExactAlarmSettings()
+            }
+            .show()
+    }
+
+    /** 打开系统的「闹钟和提醒」权限页；部分系统没有该页面时退回应用详情 */
+    private fun openExactAlarmSettings() {
+        val packageUri = Uri.parse("package:$packageName")
+        try {
+            startActivity(Intent(Settings.ACTION_REQUEST_SCHEDULE_EXACT_ALARM, packageUri))
+        } catch (e: Exception) {
+            try {
+                startActivity(Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS, packageUri))
+            } catch (ignored: Exception) {
+            }
+        }
+    }
+
+    /** 跳转系统通知设置中的应用通知页，可调整锁屏、悬浮、声音等 */
+    private fun openNotificationSettings() {
+        val packageUri = Uri.parse("package:$packageName")
+        try {
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+                startActivity(
+                    Intent(Settings.ACTION_APP_NOTIFICATION_SETTINGS)
+                        .putExtra(Settings.EXTRA_APP_PACKAGE, packageName)
+                )
+            } else {
+                startActivity(Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS, packageUri))
+            }
+        } catch (e: Exception) {
+            try {
+                startActivity(Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS, packageUri))
+            } catch (ignored: Exception) {
+            }
+        }
+    }
+
+    /** 展开 / 收起提醒时间设置，箭头同步旋转 */
+    private fun toggleReminderDetail() {
+        val expand = !reminderDetail.isVisible
+        TransitionManager.beginDelayedTransition(
+            drawerMenu as ViewGroup,
+            AutoTransition().setDuration(REMINDER_DETAIL_ANIM_DURATION)
+        )
+        reminderDetail.isVisible = expand
+        btnReminderExpand.animate()
+            .rotation(if (expand) 180f else 0f)
+            .setDuration(REMINDER_DETAIL_ANIM_DURATION)
+            .start()
+    }
+
+    private fun updateReminderTimeText() {
+        tvReminderTime.text = getString(
+            R.string.menu_notify_time_value,
+            ReminderScheduler.getHour(this),
+            ReminderScheduler.getMinute(this)
+        )
+    }
+
+    /** 上下滑动滚轮选择每日提醒时间：小时 00–23、分钟 00–59 循环 */
+    private fun showReminderTimePicker() {
+        TimeWheelPickerDialog.show(
+            this,
+            ReminderScheduler.getHour(this),
+            ReminderScheduler.getMinute(this)
+        ) { hour, minute ->
+            ReminderScheduler.setTime(this, hour, minute)
+            updateReminderTimeText()
+        }
     }
 
     private fun resetSwipe() {
@@ -2455,7 +2630,7 @@ class MainActivity : AppCompatActivity() {
 
     /** 导入入口：本地文件 / 从微信或QQ导入 */
     private fun showImportDialog() {
-        MaterialAlertDialogBuilder(this)
+        val dialog = MaterialAlertDialogBuilder(this)
             .setTitle(R.string.backup_import_title)
             .setItems(
                 arrayOf(
@@ -2470,6 +2645,10 @@ class MainActivity : AppCompatActivity() {
             }
             .setNegativeButton(R.string.calendar_cancel, null)
             .show()
+        // 选项左侧再缩进 16dp，不与标题左对齐
+        dialog.window?.findViewById<View>(androidx.appcompat.R.id.select_dialog_listview)?.let {
+            it.setPadding(it.paddingLeft + dp(20), it.paddingTop, it.paddingRight, it.paddingBottom)
+        }
     }
 
     /** 本地文件：系统文件选择器（本机由自带文件管理响应） */
@@ -2702,6 +2881,9 @@ class MainActivity : AppCompatActivity() {
 
         /** 抽屉展开时覆盖在内容上的遮罩最大透明度 */
         private const val DRAWER_SCRIM_ALPHA = 0.6f
+
+        /** 抽屉中提醒时间区域展开 / 收起与箭头旋转时长 */
+        private const val REMINDER_DETAIL_ANIM_DURATION = 200L
 
         /** 日期周围事件色点圆环的半径（dp），色点外缘需保持在选中日期圆圈内 */
         private const val DOT_RING_RADIUS_DP = 16

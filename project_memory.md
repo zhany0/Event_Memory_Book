@@ -59,6 +59,18 @@
 - `FileProvider` authority 为 `${applicationId}.fileprovider`，`res/xml/file_paths.xml` 只暴露 `cache/export/`；导入临时文件放在 `cache/import/`，确认后 `applyBackup()` 写回 `SharedPreferences` 与照片目录，随后 `refreshEvents()` 与 `EventsWidgetProvider.refreshAll()` 刷新界面和桌面组件。
 - 系统自动备份规则：`backup_rules.xml`（Android 12 以下）与 `data_extraction_rules.xml`（Android 12+）在云备份中排除 `event_photos/`，避免超过 25MB 上限导致整份备份失败；设备间迁移不设限制，可连同照片搬运。
 
+### 设置与每日提醒
+- 左侧抽屉改为「设置」栏 + 「数据备份」栏两段结构：抽屉顶部标题为应用名，设置栏在数据备份栏上方，两栏各有一个 13sp 小标题。
+- 设置栏只有「通知提醒」一项：整行（含铃铛图标、文字、`MaterialSwitch` 开关、右侧下拉箭头）高 56dp；点击整行或箭头用 `AutoTransition` 展开 / 收起下方「通知时间」「通知设置」两行（各 56dp、左内边距 64dp 与文字对齐），箭头同步旋转 180°，动画 200ms。下拉展开区域的底色为 6% 黑色叠层（`#0F000000`），略深于上方设置项，深浅模式都适用。
+- 「通知时间」行显示当前时间（`%1$02d:%2$02d`），点击弹出上下滑动滚轮的时分选择对话框（`TimeWheelPickerDialog.kt` + `dialog_time_wheel_picker.xml`）：小时 00–23、分钟 00–59 各自循环滚动，默认 20:00，修改后若开关已开启立即重新调度。
+- 下拉区域第二行「通知设置」（无右侧箭头）跳转系统应用通知页：`Settings.ACTION_APP_NOTIFICATION_SETTINGS` + `EXTRA_APP_PACKAGE`（Android 8 以下或失败退回应用详情页），可调锁屏、悬浮、声音等。
+- 滚轮实现：两个 `RecyclerView` 各用 `LinearSnapHelper` 中间吸附，适配器长度 = 列数 × 1000 循环段、数字取 `position % 列数`，从中间段起始；RecyclerView 上下 padding = 2 个项高（项高 44dp、可见 5 行、总高 220dp），首尾数字也能居中；滚动时按与中心距离衰减 alpha（最低 0.2），中间选中行底下有 `colorSurfaceVariant` 圆角底。
+- 设置持久化在独立 `SharedPreferences("reminder_settings")`：`enabled`、`hour`、`minute`；不随备份导出（设备相关）。实现见 `ReminderScheduler.kt`。
+- 每日提醒用 `AlarmManager` 单次闹钟按天调度：`scheduleNext()` 取当天设定时刻，已过则顺延一天。已授予精确闹钟权限时用 `setAlarmClock`（不受 Doze / 省电策略限制，状态栏会显示闹钟图标），否则退回 `setAndAllowWhileIdle`（可能被系统推迟）。`ReminderReceiver` 到点发通知后再次 `reschedule()` 安排次日，并监听 `BOOT_COMPLETED`、`MY_PACKAGE_REPLACED`、`SCHEDULE_EXACT_ALARM_PERMISSION_STATE_CHANGED` 恢复调度；`MainActivity.onResume()` 也会 `reschedule()`，修正被系统清理的闹钟或升级为闹钟型提醒。
+- Android 12+ 打开提醒开关时若没有精确闹钟权限，弹窗引导跳转系统「闹钟和提醒」设置页（`ACTION_REQUEST_SCHEDULE_EXACT_ALARM`，失败退回应用详情页），否则非精确提醒会被系统推迟。
+- 通知渠道 `daily_reminder_v2`（名称「每日记事提醒」）：`IMPORTANCE_HIGH` 使悬浮通知与声音默认开启，`lockscreenVisibility = VISIBILITY_PUBLIC` 让锁屏通知与详情默认显示，`enableVibration(true)` 默认开启震动；旧渠道 `daily_reminder` 在创建新渠道时删除（渠道重要性创建后不可改，只能换 ID）。通知本身另设 `DEFAULT_SOUND | DEFAULT_VIBRATE` 与 `PRIORITY_HIGH`、`VISIBILITY_PUBLIC` 兼容 Android 8 以下。通知小图标 `ic_notification.xml`（纯白 alpha 图形），点击通知打开 `MainActivity`。Android 13+ 打开开关时通过 `POST_NOTIFICATIONS` 运行时权限申请，拒绝则开关退回关闭并提示「通知权限未开启，无法发送提醒」。
+- 清单新增权限 `POST_NOTIFICATIONS`、`SCHEDULE_EXACT_ALARM`、`RECEIVE_BOOT_COMPLETED`，并注册 `ReminderReceiver`（`exported=false`，仅接收系统广播与闹钟）。
+
 ## 构建
 
 - 命令行构建需先设置 `JAVA_HOME` 为 Android Studio 自带 JDK（`D:\Android\Android Studio\jbr`），再执行 `.\gradlew.bat :app:assembleDebug`。
