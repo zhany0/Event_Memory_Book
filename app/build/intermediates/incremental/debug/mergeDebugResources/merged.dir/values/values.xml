@@ -2024,6 +2024,7 @@
     <string name="calendar_add_event_desc">添加事件</string>
     <string name="calendar_add_event_title">添加事件</string>
     <string name="calendar_cancel">取消</string>
+    <string name="calendar_confirm">确定</string>
     <string name="calendar_delete">删除</string>
     <string name="calendar_delete_event_message">确认删除“%1$s”吗？</string>
     <string name="calendar_event_already_added">今天已经做过这件事了</string>
@@ -2114,9 +2115,16 @@
     <string name="material_timepicker_text_input_mode_description">Switch to text input mode for the time input.</string>
     <string name="menu_backup_title">数据备份</string>
     <string name="menu_close">关闭菜单</string>
-    <string name="menu_export">导出或分享本地数据</string>
-    <string name="menu_import">导入本地数据</string>
+    <string name="menu_export">导出本机数据</string>
+    <string name="menu_import">导入数据</string>
+    <string name="menu_notification_settings">通知设置</string>
+    <string name="menu_notify_expand">展开通知时间设置</string>
+    <string name="menu_notify_reminder">通知提醒</string>
+    <string name="menu_notify_time">通知时间</string>
+    <string name="menu_notify_time_value">%1$02d:%2$02d</string>
     <string name="menu_open">打开菜单</string>
+    <string name="menu_reminder_time_picker_title">选择提醒时间</string>
+    <string name="menu_settings_title">设置</string>
     <string description="Content description for new notification (no number count) [CHAR_LIMIT=NONE]" name="mtrl_badge_numberless_content_description">New notification</string>
     <string name="mtrl_checkbox_button_icon_path_checked" translatable="false">M14,18.2 11.4,15.6 10,17 14,21 22,13 20.6,11.6z</string>
     <string name="mtrl_checkbox_button_icon_path_group_name" translatable="false">icon</string>
@@ -2193,6 +2201,13 @@
     <string name="photo_save_failed">保存失败</string>
     <string name="photo_save_success">已保存到相册</string>
     <string name="photo_viewer_save">保存图片</string>
+    <string name="reminder_channel_description">每天在设定时间提醒记录当天的事情</string>
+    <string name="reminder_channel_name">每日记事提醒</string>
+    <string name="reminder_exact_alarm_go">去设置</string>
+    <string name="reminder_exact_alarm_later">暂不设置</string>
+    <string name="reminder_exact_alarm_message">请在系统设置中开启 闹钟和提醒 ，确保推送功能正常使用</string>
+    <string name="reminder_notification_text">到时间啦，记一下今天的事情吧</string>
+    <string name="reminder_permission_denied">通知权限未开启，无法发送提醒</string>
     <string name="search_menu_title">Search</string>
     <string name="searchbar_scrolling_view_behavior" translatable="false">
     com.google.android.material.search.SearchBar$ScrollingViewBehavior

@@ -1,5 +1,5 @@
 repositories {
   system: GIT
   local_root_path: "$PROJECT_DIR"
-  revision: "61de02b0bc03a9e72dea7ca92549099facf7262a"
+  revision: "5b865ca9c6da041d700c12a20ace5bf6d6a6185a"
 }
